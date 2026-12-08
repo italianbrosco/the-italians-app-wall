@@ -46,3 +46,24 @@ Updated December 7, 2026
 | `pt-airman-readiness.webp` | December 4 PT Airman promotional capture of the readiness dashboard |
 | `sailor-pt.webp` | Sailor PT iPhone simulator readiness capture for build 8 |
 | `soldier-pt.webp` | Soldier PT iPhone simulator readiness capture from December 6 |
+
+## December 7 build capture refresh
+
+| Showcase asset | Source |
+| --- | --- |
+| `calcspace-build27.webp` | Flutter release web build 1.0.3 (27), using the verified December 5 promotional build |
+| `coast-pt-build7.webp` | iPhone Simulator release build 7, built from the gold crossed-anchor release source `012ed28` |
+| `devil-pt-build9.webp` | iPhone Simulator capture of `c8a7396`, the Devil PT rebrand source used for the build 9 release |
+| `dicey-dice-unreal-preview.webp` | Portrait Unreal runtime capture from the December 7 1.0.1 release source. The tile marks this screenshot as a preview because the public store still serves 1.0.0. |
+| `dont-touch-red-build24.webp` | App Store Connect build 24 screenshot set, `02-survive.png` |
+| `draw-your-defense-build4.webp` | App Store Connect build 4 screenshot set, `03-active-wave.png` |
+| `family-catechism-build14.webp` | iPhone Simulator release build 14, captured at the current first-run screen |
+| `get-in-line-current.webp` | Mobile web capture of `d545f22`, the source revision recorded for the October submission |
+| `marbles-build40.webp` | December 7 Unreal playback capture of the fixed-camera dice close-up, from the same revision as iOS build 40 |
+| `mortgage-calculator-payment.webp` | December 4 mobile web capture from the current repository source. The installed App Store build is 1.1.6 (24). |
+| `mulligan-madness-build11.webp` | Mobile web QA capture from the December 5 build 11 release source |
+| `mustard-seed-church-build26.webp` | iPhone Simulator build 26 home screen |
+| `real-or-ai-build38.webp` | December 5 mobile web capture from the verified 1.0.2 (38) release source |
+| `ricochet-current-campaign.webp` | Fresh mobile web capture from `077d9c4`, which contains the current 100-room campaign |
+| `sailor-pt-build8.webp` | iPhone Simulator release build 8, built from the Sailor PT Gold Linework source |
+| `tin-wings-store-gameplay.webp` | Landscape flight capture associated with the App Store Connect 1.2.0 screenshot set. Build 40 is the newest upload. |

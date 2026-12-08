@@ -5,9 +5,8 @@ window.APP_CATALOG = [
     category: "Church community",
     description: "Explore worship times, beliefs, leadership, giving, sermons, and member resources for Mustard Seed Church in Mascoutah, Illinois.",
     icon: "/assets/icons/mustard-seed-church.png",
-    screenshot: "/assets/screenshots/mustard-seed-church.webp",
-    screenshotVersion: "20260825.1",
-    screenshotAlt: "Mustard Seed Church home screen with worship information, a welcome message, visit and sermon actions, and church navigation",
+    screenshot: "/assets/screenshots/mustard-seed-church-build26.webp",
+    screenshotAlt: "Mustard Seed Church home screen with worship details, plan-a-visit and sermon links",
     accent: "forest"
   },
   {
@@ -17,13 +16,13 @@ window.APP_CATALOG = [
     description: "Roll polyhedral dice, a true 100-face D100, and a sculpted coin in 3D or 2D. Customize your tray, save favorite sets, and revisit your last 50 rolls—offline, with no account or purchases.",
     cardDescription: "Roll dice, D100s, and coins. Save sets and your last 50 rolls.",
     icon: "/assets/icons/dicey-dice.webp",
-    screenshot: "/assets/screenshots/dicey-dice.webp",
-    screenshotVersion: "20261002.1",
-    screenshotAlt: "Dicey Dice showing a true 100-face D100 and sculpted coin in 2D mode, with dice results, total, settings, and polyhedral dice tray",
+    screenshot: "/assets/screenshots/dicey-dice-unreal-preview.webp",
+    screenshotAlt: "Dicey Dice 1.0.1 preview showing the 2D dice tray and roll controls",
     accent: "amber",
     supportUrl: "/dice-and-dice/support/",
     privacyUrl: "/dice-and-dice/privacy/",
-    stores: { appStore: "https://apps.apple.com/us/app/dicey-dice-3d-dice-roller/id6805211632" }
+    stores: { appStore: "https://apps.apple.com/us/app/dicey-dice-3d-dice-roller/id6805211632" },
+    preview: true
   },
   {
     id: "embrace-the-suck",
@@ -72,9 +71,8 @@ window.APP_CATALOG = [
     category: "Family board game",
     description: "Roll, race, block, and capture on a wooden board. Play with friends or face computer opponents.",
     icon: "/assets/icons/marbles.webp",
-    screenshot: "/assets/screenshots/marbles.webp",
-    screenshotVersion: "20260922.2",
-    screenshotAlt: "Marbles build 23 local four-player match on the current wooden cross board",
+    screenshot: "/assets/screenshots/marbles-build40.webp",
+    screenshotAlt: "Marbles showing two dice on the wooden board during a four-player match",
     accent: "amber",
     orientation: "landscape"
   },
@@ -84,9 +82,8 @@ window.APP_CATALOG = [
     category: "Everyday utility",
     description: "Run up to four calculators side by side, with saved tabs for separate workspaces.",
     icon: "/assets/icons/calcspace.webp",
-    screenshot: "/assets/screenshots/calcspace.webp",
-    screenshotVersion: "20260824.1",
-    screenshotAlt: "CalcSpace calculator chooser with everyday, scientific, conversion, and planning tools",
+    screenshot: "/assets/screenshots/calcspace-build27.webp",
+    screenshotAlt: "CalcSpace with four calculators in one workspace",
     accent: "indigo",
     stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.multicalc.multiCalc", appStore: "https://apps.apple.com/us/app/calcspace/id6789995674" }
   },
@@ -107,9 +104,8 @@ window.APP_CATALOG = [
     category: "Real estate",
     description: "Five private real-estate calculators for payments, affordability, VA loans, refinancing, and rentals.",
     icon: "/assets/icons/mortgage-calculator.webp",
-    screenshot: "/assets/screenshots/mortgage-calculator.webp",
-    screenshotVersion: "20260824.1",
-    screenshotAlt: "Mortgage Calculator Suite home screen with estimate shortcuts and recent estimates",
+    screenshot: "/assets/screenshots/mortgage-calculator-payment.webp",
+    screenshotAlt: "Mortgage Calculator Suite Home Payment screen with a monthly estimate and adjustable loan inputs",
     accent: "olive",
     stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.theitalians.mortgagecalculator", appStore: "https://apps.apple.com/us/app/mortgage-calculator-suite/id6790174039" }
   },
@@ -213,8 +209,8 @@ window.APP_CATALOG = [
     category: "Daily game",
     description: "Spot AI-generated images in a daily challenge, themed rounds, or live matches with friends.",
     icon: "/assets/icons/real-or-ai.webp",
-    screenshot: "/assets/screenshots/real-or-ai.webp",
-    screenshotAlt: "Real or AI answer screen revealing an AI-generated modern house image",
+    screenshot: "/assets/screenshots/real-or-ai-build38.webp",
+    screenshotAlt: "Real or AI daily challenge showing an animal photo and the Real and AI answer buttons",
     accent: "amber",
     stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.italianbros.realorai", appStore: "https://apps.apple.com/us/app/real-or-ai-daily-challenge/id6799536279" }
   },
@@ -234,8 +230,8 @@ window.APP_CATALOG = [
     category: "Reflex game",
     description: "Dodge hazards in 30-second waves as each new color brings a different temporary debuff.",
     icon: "/assets/icons/dont-touch-red.png",
-    screenshot: "/assets/screenshots/dont-touch-red-build-4.png",
-    screenshotAlt: "Don’t Touch Red home screen with one Play button, compact navigation, and the red-and-white dot mark",
+    screenshot: "/assets/screenshots/dont-touch-red-build24.webp",
+    screenshotAlt: "Don’t Touch Red gameplay preview showing a white dot dodging a swarm of red hazards",
     accent: "red"
   },
   {
@@ -255,8 +251,8 @@ window.APP_CATALOG = [
     category: "Social ranking game",
     description: "Rank funny dilemmas, reveal the crowd’s consensus, and compare choices with friends.",
     icon: "/assets/icons/get-in-line.png",
-    screenshot: "/assets/screenshots/get-in-line-build-11.png",
-    screenshotAlt: "Get In Line community insights showing four question-specific global statistics in a two-column layout",
+    screenshot: "/assets/screenshots/get-in-line-current.webp",
+    screenshotAlt: "Get In Line ranking round with four answers to put in order",
     accent: "purple"
   },
   {
@@ -265,8 +261,8 @@ window.APP_CATALOG = [
     category: "Arcade game",
     description: "Fast biplane dogfights with solo survival, online rooms, rockets, ejection, and parachute rescues.",
     icon: "/assets/icons/tin-wings.webp",
-    screenshot: "/assets/screenshots/tin-wings.webp",
-    screenshotAlt: "Tin Wings clay-style landscape menu with Solo, Online, and Garage actions",
+    screenshot: "/assets/screenshots/tin-wings-store-gameplay.webp",
+    screenshotAlt: "Tin Wings showing its landscape flight view over a clay-style airfield with the in-game controls",
     accent: "steel",
     orientation: "landscape"
   },
@@ -276,9 +272,8 @@ window.APP_CATALOG = [
     category: "Arcade defense game",
     description: "Scribble limited-life shields inside Pip's defense ring, bounce attacks back, and stack upgrades between waves.",
     icon: "/assets/icons/draw-your-defense.webp",
-    screenshot: "/assets/screenshots/draw-your-defense.webp",
-    screenshotVersion: "20260826.1",
-    screenshotAlt: "Draw Your Defense opening screen with Pip and the Grab the Crayon action",
+    screenshot: "/assets/screenshots/draw-your-defense-build4.webp",
+    screenshotAlt: "Draw Your Defense showing Pip, a hand-drawn shield, and approaching enemies in an active wave",
     accent: "blue"
   },
   {
@@ -287,9 +282,8 @@ window.APP_CATALOG = [
     category: "Family discipleship",
     description: "Guide parent-led lessons, Scripture study, adaptive review, family games, reminders, and printable devotionals from one private family library.",
     icon: "/assets/icons/family-catechism.webp",
-    screenshot: "/assets/screenshots/family-catechism.webp",
-    screenshotVersion: "20260922.1",
-    screenshotAlt: "Family Catechism Today screen with a family lesson, review queue, weekly rhythm, and bottom navigation",
+    screenshot: "/assets/screenshots/family-catechism-build14.webp",
+    screenshotAlt: "Family Catechism welcome screen introducing daily lessons and family setup",
     accent: "forest"
   },
   {
@@ -297,9 +291,9 @@ window.APP_CATALOG = [
     name: "Coast PT",
     category: "Fitness readiness",
     description: "Score Coast Guard fitness events, plan goals, run event timers, and keep assessment history locally with current readiness guidance.",
-    icon: "/assets/icons/coast-pt.webp",
-    screenshot: "/assets/screenshots/coast-pt-setup.webp",
-    screenshotAlt: "Coast PT mission settings with a local profile and first-watch setup",
+    icon: "/assets/icons/coast-pt-crossed-anchors.webp",
+    screenshot: "/assets/screenshots/coast-pt-build7.webp",
+    screenshotAlt: "Coast PT readiness dashboard with Coast Guard fitness assessment tools",
     accent: "blue"
   },
   {
@@ -308,8 +302,8 @@ window.APP_CATALOG = [
     category: "Fitness readiness",
     description: "Estimate Marine Corps PFT and CFT scores, practice timed events, and track assessments offline.",
     icon: "/assets/icons/devil-pt.webp",
-    screenshot: "/assets/screenshots/devil-pt.webp",
-    screenshotAlt: "Marine Corps fitness readiness dashboard in Devil PT",
+    screenshot: "/assets/screenshots/devil-pt-build9.webp",
+    screenshotAlt: "Devil PT readiness dashboard with Marine Corps fitness assessment tools",
     accent: "red"
   },
   {
@@ -318,8 +312,8 @@ window.APP_CATALOG = [
     category: "Fitness readiness",
     description: "Estimate Navy PFA scores, practice events, and track readiness and assessments offline.",
     icon: "/assets/icons/sailor-pt.webp",
-    screenshot: "/assets/screenshots/sailor-pt.webp",
-    screenshotAlt: "Navy fitness readiness dashboard in Sailor PT",
+    screenshot: "/assets/screenshots/sailor-pt-build8.webp",
+    screenshotAlt: "Sailor PT readiness dashboard with Navy fitness assessment tools",
     accent: "steel"
   },
   {
@@ -359,8 +353,8 @@ window.APP_CATALOG = [
     category: "Golf card game",
     description: "Draw cards that change how you play each hole and keep score for up to eight golfers on one phone.",
     icon: "/assets/icons/mulligan-madness.webp",
-    screenshot: "/assets/screenshots/mulligan-madness.webp",
-    screenshotAlt: "Mulligan Madness home screen with actions to start a round and browse the deck",
+    screenshot: "/assets/screenshots/mulligan-madness-build11.webp",
+    screenshotAlt: "Mulligan Madness home screen with the Play the Challenge button and current red-and-white artwork",
     accent: "forest",
     supportUrl: "/mulligan-madness/support/",
     privacyUrl: "/mulligan-madness/privacy/"
@@ -369,10 +363,10 @@ window.APP_CATALOG = [
     id: "ricochet",
     name: "Ricochet!",
     category: "Kinetic puzzle game",
-    description: "Launch one ball, bank shots off the walls, and clear twelve precision puzzle rooms with armored and chain-reaction targets.",
+    description: "Launch one ball, bank shots off walls, and clear 100 hand-built puzzle rooms with armored and chain-reaction targets.",
     icon: "/assets/icons/ricochet.webp",
-    screenshot: "/assets/screenshots/ricochet.webp",
-    screenshotAlt: "Ricochet room one showing three targets, the aiming guide, remaining shots, and the launch ball",
+    screenshot: "/assets/screenshots/ricochet-current-campaign.webp",
+    screenshotAlt: "Ricochet showing a room from the 100-room campaign, with targets and the shot guide",
     accent: "lime"
   }
 ];
