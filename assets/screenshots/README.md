@@ -67,3 +67,10 @@ Updated December 7, 2026
 | `ricochet-current-campaign.webp` | Fresh mobile web capture from `077d9c4`, which contains the current 100-room campaign |
 | `sailor-pt-build8.webp` | iPhone Simulator release build 8, built from the Sailor PT Gold Linework source |
 | `tin-wings-store-gameplay.webp` | Landscape flight capture associated with the App Store Connect 1.2.0 screenshot set. Build 40 is the newest upload. |
+
+## Full-board and current PT Airman captures
+
+| Showcase asset | Source |
+| --- | --- |
+| `marbles-build40-full-board.webp` | Build 40 Unreal play session `Dice Closeup QA/wide/Board-01.png`. The entire frame is preserved, including the board and controls. |
+| `pt-airman-build8-readiness.webp` | Fresh iPhone Simulator capture built from the archived App Store 1.1.0 (8) release source, revision `2456108`. The screen shows the profile selector and readiness dashboard. |

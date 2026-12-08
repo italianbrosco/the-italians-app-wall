@@ -598,21 +598,15 @@ button:focus-visible {
   object-fit: contain;
 }
 
-.promo-backdrop {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.31;
-  mask-image: linear-gradient(180deg, #000 28%, transparent 92%);
+.app-panel.has-landscape-preview {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 46%);
 }
 
 .has-landscape-preview .phone-preview {
-  width: 89%;
+  width: 92%;
   aspect-ratio: 2.11;
   border-radius: 10px;
-  transform: rotate(-10deg);
+  transform: rotate(-4deg);
 }
 
 .has-landscape-preview .app-screenshot {
@@ -625,7 +619,7 @@ button:focus-visible {
   }
 
   .app-panel.has-landscape-preview:hover .phone-preview {
-    transform: rotate(-5deg) translateY(-4px);
+    transform: rotate(0deg) translateY(-4px);
   }
 }
 
@@ -874,6 +868,10 @@ button:focus-visible {
   .app-panel {
     padding: 8px;
     grid-template-columns: minmax(0, 1fr) minmax(0, 39%);
+  }
+
+  .app-panel.has-landscape-preview {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 43%);
   }
 
   .app-summary {

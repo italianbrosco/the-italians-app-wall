@@ -40,8 +40,8 @@ window.APP_CATALOG = [
     category: "Fitness readiness",
     description: "Calculate Air Force fitness scores, practice timed events and HAMR cadence, and keep assessment history on your device.",
     icon: "/assets/icons/pt-airman.webp",
-    screenshot: "/assets/screenshots/pt-airman-readiness.webp",
-    screenshotAlt: "PT Airman dashboard with readiness and fitness assessment tools",
+    screenshot: "/assets/screenshots/pt-airman-build8-readiness.webp",
+    screenshotAlt: "PT Airman 1.1 readiness dashboard showing the profile selector, next-test scheduling, and score goals",
     accent: "blue",
     stores: { appStore: "https://apps.apple.com/us/app/pt-airman/id6804261545" }
   },
@@ -71,8 +71,8 @@ window.APP_CATALOG = [
     category: "Family board game",
     description: "Roll, race, block, and capture on a wooden board. Play with friends or face computer opponents.",
     icon: "/assets/icons/marbles.webp",
-    screenshot: "/assets/screenshots/marbles-build40.webp",
-    screenshotAlt: "Marbles showing two dice on the wooden board during a four-player match",
+    screenshot: "/assets/screenshots/marbles-build40-full-board.webp",
+    screenshotAlt: "Marbles showing the entire wooden board, four player panels, turn indicator, dice controls, and chat",
     accent: "amber",
     orientation: "landscape"
   },

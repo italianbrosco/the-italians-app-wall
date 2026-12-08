@@ -98,7 +98,6 @@
           </div>
         </div>
         <figure class="app-promo${app.preview ? " app-promo-upcoming" : ""}">
-          ${isLandscape ? `<img class="promo-backdrop" src="${escapeHtml(screenshotSrc)}" alt="" ${imageLoading} decoding="async" />` : ""}
           <div class="phone-preview">
             <img class="app-screenshot" src="${escapeHtml(screenshotSrc)}"
               alt="${escapeHtml(app.screenshotAlt)}" ${imageLoading} decoding="async" />
