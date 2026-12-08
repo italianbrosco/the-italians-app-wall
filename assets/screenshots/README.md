@@ -32,3 +32,17 @@ Imported and verified through September 22, 2026:
 | `turnover-ready.webp` | Current native iPhone storefront source `store-assets/app-store/screenshots/en-US_iphone-6.9_01-continuity.png`, resized without cropping |
 
 The WebP derivatives are resized for website delivery only. Preserve the corresponding App Store Connect listing or verified app capture as the source of truth when refreshing a screen.
+
+
+Updated December 7, 2026
+
+| Showcase asset | Authentic source |
+| --- | --- |
+| `bright-buds-home.webp` | Bright Buds native web bundle, captured on its activity picker at phone size |
+| `coast-pt-setup.webp` | Coast PT iPhone simulator capture of the mission settings screen |
+| `devil-pt.webp` | December 5 iPhone simulator capture of the Marine Corps readiness dashboard |
+| `dicey-dice.webp` | Dicey Dice 1.0.0 screenshot of a D100 and coin in the 2D dice tray |
+| `mulligan-madness.webp` | Mulligan Madness QA capture of the app home screen |
+| `pt-airman-readiness.webp` | December 4 PT Airman promotional capture of the readiness dashboard |
+| `sailor-pt.webp` | Sailor PT iPhone simulator readiness capture for build 8 |
+| `soldier-pt.webp` | Soldier PT iPhone simulator readiness capture from December 6 |

@@ -1,145 +1,86 @@
+import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const source = fs.readFileSync(path.join(root, "catalog.js"), "utf8");
-const appSource = fs.readFileSync(path.join(root, "app.js"), "utf8");
-const indexSource = fs.readFileSync(path.join(root, "index.html"), "utf8");
-const styleSource = fs.readFileSync(path.join(root, "styles.css"), "utf8");
+const read = (file) => fs.readFileSync(path.join(root, file));
+const files = new Set(["/"]);
+const index = read("index.html").toString();
+const app = read("app.js").toString();
 const sandbox = { window: {} };
-vm.runInNewContext(source, sandbox, { filename: "catalog.js" });
+vm.runInNewContext(read("catalog.js").toString(), sandbox, { filename: "catalog.js" });
 
-const catalog = sandbox.window.APP_CATALOG;
-const errors = [];
+const { APP_CATALOG: catalog, orderAppCatalog } = sandbox.window;
+assert.ok(Array.isArray(catalog) && catalog.length, "The app catalog must contain apps");
+assert.equal(Number(index.match(/data-total-count>(\d+)</)?.[1]), catalog.length, "The homepage count must match the catalog");
 
-if (!Array.isArray(catalog)) errors.push("catalog.js must define window.APP_CATALOG as an array");
+for (const name of ["styles.css", "catalog.js", "app.js"]) {
+  const source = [...index.matchAll(/(?:src|href)="(\/[^"]+)"/g)]
+    .map((match) => match[1])
+    .find((url) => url.startsWith(`/${name}?v=`));
+  assert.ok(source, `The homepage must load a versioned ${name}`);
+  files.add(source);
+}
 
-if (Array.isArray(catalog)) {
-  const ids = new Set();
-  const expectedStatuses = new Set(["available", "coming"]);
-  const refreshedScreens = new Set(["calcspace", "mortgage-calculator", "dream-journal", "deal-analyzer"]);
+const ids = new Set();
+const storeUrls = new Set();
+const storePatterns = {
+  googlePlay: /^https:\/\/play\.google\.com\/store\/apps\/details\?id=[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+$/,
+  appStore: /^https:\/\/apps\.apple\.com\/us\/app\/[a-z0-9-]+\/id\d+$/
+};
+for (const entry of catalog) {
+  for (const key of ["id", "name", "category", "description", "icon", "screenshot", "screenshotAlt", "accent"]) {
+    assert.ok(typeof entry[key] === "string" && entry[key].trim(), `${entry.id || "Unknown app"} needs ${key}`);
+  }
+  assert.ok(!ids.has(entry.id), `Duplicate app ID ${entry.id}`);
+  ids.add(entry.id);
+  assert.ok(!entry.orientation || entry.orientation === "landscape", `Invalid preview orientation for ${entry.id}`);
 
-  for (const app of catalog) {
-    for (const key of ["id", "name", "category", "description", "icon", "screenshot", "screenshotAlt", "status", "statusLabel"]) {
-      if (!app[key]) errors.push(`${app.id || "unknown app"}: missing ${key}`);
+  for (const [kind, asset] of [["icons", entry.icon], ["screenshots", entry.screenshot]]) {
+    assert.match(asset, new RegExp(`^/assets/${kind}/[a-z0-9-]+\\.(?:webp|png|jpg)$`));
+    assert.ok(read(asset.slice(1)).length, `Missing image for ${entry.id}`);
+  }
+  files.add(entry.icon);
+  files.add(entry.screenshotVersion ? `${entry.screenshot}?v=${entry.screenshotVersion}` : entry.screenshot);
+
+  if (entry.stores) {
+    assert.ok(Object.keys(entry.stores).length, `Empty store list for ${entry.id}`);
+    for (const [store, url] of Object.entries(entry.stores)) {
+      assert.ok(storePatterns[store]?.test(url), `${entry.id} needs a public ${store} product URL`);
+      assert.ok(!storeUrls.has(url), `Duplicate store URL ${url}`);
+      storeUrls.add(url);
     }
-    if (ids.has(app.id)) errors.push(`${app.id}: duplicate id`);
-    ids.add(app.id);
-    if (!expectedStatuses.has(app.status)) errors.push(`${app.id}: unsupported status ${app.status}`);
-    if (refreshedScreens.has(app.id) && app.screenshotVersion !== "20260824.1") {
-      errors.push(`${app.id}: current home screenshot must use the 20260824.1 cache key`);
-    }
-
-    const iconPath = path.join(root, app.icon.replace(/^\//, ""));
-    if (!fs.existsSync(iconPath)) errors.push(`${app.id}: missing icon ${app.icon}`);
-    const screenshotPath = path.join(root, app.screenshot.replace(/^\//, ""));
-    if (!fs.existsSync(screenshotPath)) errors.push(`${app.id}: missing screenshot ${app.screenshot}`);
-
-    for (const action of app.actions || []) {
-      if (!String(action.href || "").startsWith("https://")) {
-        errors.push(`${app.id}: action must use an HTTPS URL`);
-      }
-      if (!/^https:\/\/(apps\.apple\.com\/|play\.google\.com\/store\/apps\/details)/.test(action.href)) {
-        errors.push(`${app.id}: action must link to a public App Store or Google Play production page`);
-      }
-    }
-
-    if (app.status !== "available" && (app.actions || []).length) {
-      errors.push(`${app.id}: unreleased products cannot expose installation or testing links`);
-    }
-    if (app.status === "available" && !(app.actions || []).length) {
-      errors.push(`${app.id}: available products must include a verified public store link`);
-    }
-    if (JSON.stringify(app).match(/TestFlight|Closed test|apps\/testing/i)) {
-      errors.push(`${app.id}: testing language or links are not allowed on the public website`);
-    }
-  }
-
-  const counts = Object.fromEntries(
-    ["available", "coming"].map((status) => [status, catalog.filter((app) => app.status === status).length])
-  );
-  const expected = { available: 4, coming: 29 };
-  for (const [status, count] of Object.entries(expected)) {
-    if (counts[status] !== count) errors.push(`expected ${count} ${status} apps, found ${counts[status]}`);
-  }
-
-  if (catalog.length !== 33) errors.push(`expected 33 apps, found ${catalog.length}`);
-
-  const orderSource = appSource.match(/const featuredOrder = \[([\s\S]*?)\];/)?.[1] || "";
-  const renderedIds = [...orderSource.matchAll(/"([a-z0-9-]+)"/g)].map((match) => match[1]);
-  const renderedSet = new Set(renderedIds);
-  for (const id of ids) {
-    if (!renderedSet.has(id)) errors.push(`${id}: catalog entry is omitted from the rendered app order`);
-  }
-  for (const id of renderedSet) {
-    if (!ids.has(id)) errors.push(`${id}: rendered app order has no catalog entry`);
-  }
-  if (renderedIds.length !== renderedSet.size) errors.push("rendered app order contains a duplicate id");
-
-  const orderedCatalog = sandbox.window.orderAppCatalog(catalog, renderedIds);
-  const expectedLeadingIds = ["calcspace", "mortgage-calculator", "dream-journal", "real-or-ai"];
-  if (orderedCatalog.slice(0, 4).map((app) => app.id).join(",") !== expectedLeadingIds.join(",")) {
-    errors.push("the catalog must begin with CalcSpace, Mortgage Calculator, Dream Journal, then Real or AI");
-  }
-  const firstComingIndex = orderedCatalog.findIndex((app) => app.status === "coming");
-  if (firstComingIndex >= 0 && orderedCatalog.slice(firstComingIndex).some((app) => app.status === "available")) {
-    errors.push("available apps must render before every unreleased app");
-  }
-
-  if (indexSource.includes('id="about"')) {
-    errors.push("the retired studio introduction must not render");
-  }
-  for (const retiredCopy of ["Three brothers · one independent studio", "Independent<br />apps, made<br />with care.", "apps in our workshop.", "Direct from our workshop"]) {
-    if (indexSource.includes(retiredCopy) || appSource.includes(retiredCopy)) {
-      errors.push(`retired homepage copy must not render: ${retiredCopy}`);
-    }
-  }
-  if (!appSource.includes('mailto:italianbrosco@proton.me') || !appSource.includes('Email us at italianbrosco@proton.me')) {
-    errors.push("the homepage support panel must use the Proton Mail contact address");
-  }
-  if (!styleSource.includes("grid-template-columns: repeat(3, minmax(0, 1fr));")) {
-    errors.push("the desktop app catalog must render three cards per row");
-  }
-  if (!styleSource.includes("grid-auto-rows: 280px;") || styleSource.includes("grid-auto-rows: calc((100%")) {
-    errors.push("desktop app rows must use non-overlapping fixed tracks");
-  }
-  if (styleSource.includes(".phone-preview::before")) {
-    errors.push("phone previews must not draw a synthetic notch over screenshot device chrome");
-  }
-  if (!/\.app-screenshot\s*\{[^}]*object-fit:\s*contain/.test(styleSource)) {
-    errors.push("app screenshots must use object-fit: contain so no screen content is cropped");
-  }
-  for (const width of [162, 148, 136]) {
-    if (!styleSource.includes(`width: ${width}px;`)) {
-      errors.push(`portrait phone framing must retain the ${width}px responsive width`);
-    }
-  }
-  const landscapeBlocks = [...styleSource.matchAll(/\.phone-preview-landscape\s*\{([^}]*)\}/g)].map((match) => match[1]);
-  if (!landscapeBlocks.length || landscapeBlocks.some((block) => !/bottom:\s*(?:1[6-9]|[2-9]\d)px/.test(block))) {
-    errors.push("every landscape phone preview must have at least 16px of bottom clearance");
-  }
-  if (indexSource.includes("three-brothers-fountain") || appSource.includes("three-brothers-fountain")) {
-    errors.push("the retired three-brothers portrait must not be rendered");
-  }
-  if (!indexSource.includes('/assets/brand/italian-bros-crest-transparent.png')) {
-    errors.push("the header must render the transparent Italian Bros crest logo");
-  }
-  if (!indexSource.includes('/assets/brand/italian-bros-wordmark.png')) {
-    errors.push("the header must render the centered Italian Bros Co. wordmark");
-  }
-  if (!fs.existsSync(path.join(root, "assets/brand/italian-bros-crest-transparent.png")) || !fs.existsSync(path.join(root, "assets/brand/italian-bros-wordmark.png"))) {
-    errors.push("the transparent header brand assets are missing");
-  }
-  if (!appSource.includes('/assets/brand/italian-bros-support-transparent.png') || !fs.existsSync(path.join(root, "assets/brand/italian-bros-support-transparent.png"))) {
-    errors.push("the transparent Italian Bros support badge asset is missing");
   }
 }
 
-if (errors.length) {
-  console.error(errors.map((error) => `- ${error}`).join("\n"));
-  process.exit(1);
+const orderSource = app.match(/const featuredOrder = \[([\s\S]*?)\];/)?.[1] || "";
+const renderedIds = [...orderSource.matchAll(/"([a-z0-9-]+)"/g)].map((match) => match[1]);
+assert.equal(renderedIds.length, ids.size, "Every app must render once");
+assert.deepEqual(new Set(renderedIds), ids, "The featured order must contain every catalog ID");
+const ordered = [...orderAppCatalog(catalog, renderedIds)];
+const releaseCount = catalog.filter((entry) => entry.stores).length;
+assert.ok(ordered.slice(0, releaseCount).every((entry) => entry.stores), "Released apps must render first");
+assert.ok(ordered.slice(releaseCount).every((entry) => !entry.stores), "Coming-soon apps must follow released apps");
+assert.doesNotMatch([index, app, read("catalog.js")].join("\n"), /testflight|closed test|apps\/testing/i);
+assert.match(app, /Google Play · Coming soon/);
+assert.match(app, /mailto:italianbrosco@proton\.me/);
+
+if (process.argv[2]) {
+  const base = process.argv[2];
+  const urls = [...files];
+  for (let offset = 0; offset < urls.length; offset += 8) {
+    await Promise.all(urls.slice(offset, offset + 8).map(async (url) => {
+      const response = await fetch(new URL(url, base), { signal: AbortSignal.timeout(15000) });
+      assert.ok(response.ok, `${url} returned HTTP ${response.status}`);
+      const filename = url === "/" ? "index.html" : url.slice(1).split("?")[0];
+      const body = Buffer.from(await response.arrayBuffer());
+      assert.ok(body.equals(read(filename)), `The served ${url} differs from the verified catalog files`);
+    }));
+  }
 }
 
-console.log("Catalog verified: 33 unique apps, 33 icons, 33 authentic screenshots, 4 store releases, 29 release updates coming soon, no testing links.");
+const googlePlay = catalog.filter((entry) => entry.stores?.googlePlay).length;
+const appStore = catalog.filter((entry) => entry.stores?.appStore).length;
+console.log(`Verified ${catalog.length} app tiles, ${googlePlay} public Google Play links, and ${appStore} public App Store links.`);

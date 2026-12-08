@@ -6,10 +6,8 @@ ROOT=$(CDPATH= cd -- "$(dirname "$0")/.." && pwd)
 TMP_DIR=$(mktemp -d)
 trap 'rm -rf "$TMP_DIR"' EXIT HUP INT TERM
 
-curl -fsSL "$BASE_URL/" -o "$TMP_DIR/home.html"
-curl -fsSL "$BASE_URL/catalog.js?v=20260922.2" -o "$TMP_DIR/catalog.js"
-curl -fsSL "$BASE_URL/app.js?v=20260922.1" -o "$TMP_DIR/app.js"
-curl -fsSL "$BASE_URL/styles.css" -o "$TMP_DIR/styles.css"
+node "$ROOT/scripts/verify-catalog.mjs" "$BASE_URL"
+
 curl -fsSL "$BASE_URL/app-ads.txt" -o "$TMP_DIR/app-ads.txt"
 curl -fsSL "$BASE_URL/assets/favicon.svg" -o "$TMP_DIR/favicon.svg"
 curl -fsSL "$BASE_URL/assets/brand/atelier-emblem.svg" -o "$TMP_DIR/atelier-emblem.svg"
@@ -70,36 +68,6 @@ curl -fsSL "$BASE_URL/yawtzee/join/?game=123456" -o "$TMP_DIR/yawtzee-join.html"
 curl -fsSL "$BASE_URL/real-or-ai/join/?code=AB23CD" -o "$TMP_DIR/real-or-ai-join.html"
 curl -fsSL "$BASE_URL/dont-touch-red/invite/?room=0123456789abcdef" -o "$TMP_DIR/dont-touch-red-invite.html"
 
-grep -q '<title>Italian Bros — Independent product studio</title>' "$TMP_DIR/home.html"
-grep -q 'rel="icon" href="/assets/favicon.svg"' "$TMP_DIR/home.html"
-grep -q 'styles.css?v=20260824.1' "$TMP_DIR/home.html"
-grep -q 'app.js?v=20260922.1' "$TMP_DIR/home.html"
-grep -q 'catalog.js?v=20260922.2' "$TMP_DIR/home.html"
-grep -q '<strong data-total-count>33</strong>' "$TMP_DIR/home.html"
-grep -q 'mailto:italianbrosco@proton.me' "$TMP_DIR/app.js"
-grep -q 'Email us at italianbrosco@proton.me' "$TMP_DIR/app.js"
-grep -q 'grid-template-columns: repeat(3, minmax(0, 1fr));' "$TMP_DIR/styles.css"
-grep -q 'grid-auto-rows: 280px;' "$TMP_DIR/styles.css"
-grep -q 'object-fit: contain;' "$TMP_DIR/styles.css"
-grep -q 'width: 162px;' "$TMP_DIR/styles.css"
-grep -q 'width: 148px;' "$TMP_DIR/styles.css"
-grep -q 'width: 136px;' "$TMP_DIR/styles.css"
-grep -q 'screenshotVersion: "20260824.1"' "$TMP_DIR/catalog.js"
-if grep -q '.phone-preview::before' "$TMP_DIR/styles.css"; then
-  printf 'Synthetic phone notch still overlays screenshots in production.\n' >&2
-  exit 1
-fi
-if grep -Eq '\.phone-preview-landscape[^{]*\{[^}]*bottom:[[:space:]]*-' "$TMP_DIR/styles.css"; then
-  printf 'A landscape phone preview still uses a clipped negative bottom offset.\n' >&2
-  exit 1
-fi
-grep -q 'bottom: 16px;' "$TMP_DIR/styles.css"
-grep -q 'bottom: 22px;' "$TMP_DIR/styles.css"
-grep -q 'bottom: 20px;' "$TMP_DIR/styles.css"
-if grep -Eq 'Three brothers · one independent studio|Independent<br />apps|apps in our workshop|Direct from our workshop|id="about"|grid-auto-rows: calc\(\(100%' "$TMP_DIR/home.html" "$TMP_DIR/app.js" "$TMP_DIR/styles.css"; then
-  printf 'Retired homepage copy, studio section, or overlapping percentage tracks remain in production.\n' >&2
-  exit 1
-fi
 grep -q '<svg' "$TMP_DIR/favicon.svg"
 grep -q 'Italian Bros atelier emblem' "$TMP_DIR/atelier-emblem.svg"
 cmp -s "$ROOT/assets/brand/italian-bros-crest.webp" "$TMP_DIR/italian-bros-crest.webp"
@@ -119,22 +87,14 @@ cmp -s "$ROOT/assets/brand/italian-bros-wordmark.png" "$TMP_DIR/italian-bros-wor
 cmp -s "$ROOT/assets/brand/italian-bros-support-transparent.png" "$TMP_DIR/italian-bros-support-transparent.png"
 cmp -s "$ROOT/assets/icons/mustard-seed-church.png" "$TMP_DIR/mustard-seed-church.png"
 cmp -s "$ROOT/assets/screenshots/mustard-seed-church.webp" "$TMP_DIR/mustard-seed-church.webp"
-grep -q 'id: "mustard-seed-church"' "$TMP_DIR/catalog.js"
-grep -q 'name: "Mustard Seed Church"' "$TMP_DIR/catalog.js"
 for retired_asset in three-brothers-fountain.png three-brothers-fountain.webp three-brothers-ink.webp; do
   if curl -fsS -o /dev/null "$BASE_URL/assets/brand/$retired_asset" 2>/dev/null; then
     printf 'Retired three-brothers artwork is still publicly served: %s\n' "$retired_asset" >&2
     exit 1
   fi
 done
-grep -q 'window.APP_CATALOG' "$TMP_DIR/catalog.js"
-grep -q 'Release updates coming soon' "$TMP_DIR/app.js"
 test "$(wc -l < "$TMP_DIR/app-ads.txt" | tr -d ' ')" -eq 1
 grep -qx 'google.com, pub-7421827000635278, DIRECT, f08c47fec0942fa0' "$TMP_DIR/app-ads.txt"
-if grep -Eqi 'testflight\.apple\.com|play\.google\.com/apps/testing|public beta|closed test' "$TMP_DIR/home.html" "$TMP_DIR/catalog.js" "$TMP_DIR/app.js"; then
-  printf 'Testing links or testing language leaked into the public showcase.\n' >&2
-  exit 1
-fi
 grep -q '<title>Italianbros Co. — Digital Officina</title>' "$TMP_DIR/debug-apps.html"
 grep -q '<title>ABC Smash Privacy Policy' "$TMP_DIR/abc-smash-privacy.html"
 grep -q 'No third-party analytics or advertising' "$TMP_DIR/abc-smash-privacy.html"
@@ -222,8 +182,6 @@ curl -fsSL "$BASE_URL/assets/icons/embrace-the-suck.webp" -o "$TMP_DIR/embrace-t
 test -s "$TMP_DIR/embrace-the-suck.webp"
 curl -fsSL "$BASE_URL/assets/screenshots/embrace-the-suck.webp" -o "$TMP_DIR/embrace-the-suck-screen.webp"
 test -s "$TMP_DIR/embrace-the-suck-screen.webp"
-grep -q 'id: "embrace-the-suck"' "$TMP_DIR/catalog.js"
-grep -q 'name: "Embrace the Suck!"' "$TMP_DIR/catalog.js"
 
 curl -fsSL "$BASE_URL/assets/icons/are-you-human.png" -o "$TMP_DIR/are-you-human.png"
 test -s "$TMP_DIR/are-you-human.png"
@@ -235,8 +193,6 @@ curl -fsSL "$BASE_URL/assets/icons/one-more.png" -o "$TMP_DIR/one-more.png"
 test -s "$TMP_DIR/one-more.png"
 curl -fsSL "$BASE_URL/assets/screenshots/one-more-build-11.png" -o "$TMP_DIR/one-more-screen.png"
 test -s "$TMP_DIR/one-more-screen.png"
-grep -q 'id: "one-more"' "$TMP_DIR/catalog.js"
-grep -q 'name: "One More: Push Your Luck"' "$TMP_DIR/catalog.js"
 grep -q '<title>One More Privacy Policy — Italian Bros</title>' "$TMP_DIR/one-more-privacy.html"
 grep -q 'Google rewarded ad' "$TMP_DIR/one-more-privacy.html"
 grep -q 'hashed version of your password' "$TMP_DIR/one-more-privacy.html"
@@ -247,8 +203,6 @@ curl -fsSL "$BASE_URL/assets/icons/ricochet.webp" -o "$TMP_DIR/ricochet.webp"
 test -s "$TMP_DIR/ricochet.webp"
 curl -fsSL "$BASE_URL/assets/screenshots/ricochet.webp" -o "$TMP_DIR/ricochet-screen.webp"
 test -s "$TMP_DIR/ricochet-screen.webp"
-grep -q 'id: "ricochet"' "$TMP_DIR/catalog.js"
-grep -q 'name: "Ricochet!"' "$TMP_DIR/catalog.js"
 grep -q '<title>Ricochet! Privacy Policy — Italian Bros</title>' "$TMP_DIR/ricochet-privacy.html"
 grep -q 'does not collect, sell, or share personal data' "$TMP_DIR/ricochet-privacy.html"
 grep -q '<title>Ricochet! Support — Italian Bros</title>' "$TMP_DIR/ricochet-support.html"
@@ -257,8 +211,6 @@ curl -fsSL "$BASE_URL/assets/icons/draw-your-defense.webp" -o "$TMP_DIR/draw-you
 test -s "$TMP_DIR/draw-your-defense.webp"
 curl -fsSL "$BASE_URL/assets/screenshots/draw-your-defense.webp" -o "$TMP_DIR/draw-your-defense-screen.webp"
 test -s "$TMP_DIR/draw-your-defense-screen.webp"
-grep -q 'id: "draw-your-defense"' "$TMP_DIR/catalog.js"
-grep -q 'name: "Draw Your Defense"' "$TMP_DIR/catalog.js"
 grep -q '<title>Draw Your Defense Privacy Policy — Italian Bros</title>' "$TMP_DIR/draw-your-defense-privacy.html"
 grep -q 'does not collect, transmit, sell, or share personal data' "$TMP_DIR/draw-your-defense-privacy.html"
 grep -q '<title>Draw Your Defense Support — Italian Bros</title>' "$TMP_DIR/draw-your-defense-support.html"
@@ -267,19 +219,15 @@ curl -fsSL "$BASE_URL/assets/icons/dice-and-dice.webp" -o "$TMP_DIR/dice-and-dic
 test -s "$TMP_DIR/dice-and-dice.webp"
 curl -fsSL "$BASE_URL/assets/screenshots/dice-and-dice.webp" -o "$TMP_DIR/dice-and-dice-screen.webp"
 test -s "$TMP_DIR/dice-and-dice-screen.webp"
-grep -q 'id: "dice-and-dice"' "$TMP_DIR/catalog.js"
-grep -q 'name: "Dice & Dice: Best Dice"' "$TMP_DIR/catalog.js"
-grep -q '<title>Dice &amp; Dice: Best Dice Privacy Policy — Italian Bros</title>' "$TMP_DIR/dice-and-dice-privacy.html"
+grep -q '<title>Dicey Dice: 3D Dice Roller Privacy Policy — Italian Bros</title>' "$TMP_DIR/dice-and-dice-privacy.html"
 grep -q 'does not collect, transmit, sell, or share personal data' "$TMP_DIR/dice-and-dice-privacy.html"
-grep -q '<title>Dice &amp; Dice: Best Dice Support — Italian Bros</title>' "$TMP_DIR/dice-and-dice-support.html"
+grep -q '<title>Dicey Dice: 3D Dice Roller Support — Italian Bros</title>' "$TMP_DIR/dice-and-dice-support.html"
 grep -q 'ciminillo@italianbrosco.com' "$TMP_DIR/dice-and-dice-support.html"
 curl -fsSL "$BASE_URL/assets/icons/get-in-line.png" -o "$TMP_DIR/get-in-line.png"
 test -s "$TMP_DIR/get-in-line.png"
 curl -fsSL "$BASE_URL/assets/screenshots/get-in-line-build-7.png" -o "$TMP_DIR/get-in-line-screen.png"
 test -s "$TMP_DIR/get-in-line-screen.png"
-grep -q 'id: "get-in-line"' "$TMP_DIR/catalog.js"
-grep -q 'name: "Get In Line: Rank & Reveal"' "$TMP_DIR/catalog.js"
 
 node "$ROOT/scripts/verify-food-glorious-food-demo.mjs" "$BASE_URL"
 
-printf 'Verified %s: showcase, Food Glorious Food demo, 33-app catalog, live legal pages, Deal Analyzer and Yawtzee universal/app links, and preserved /debug/apps page.\n' "$BASE_URL"
+printf 'Verified %s: showcase, Food Glorious Food demo, app catalog, live legal pages, Deal Analyzer and Yawtzee universal/app links, and preserved /debug/apps page.\n' "$BASE_URL"

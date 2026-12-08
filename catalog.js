@@ -8,25 +8,22 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/mustard-seed-church.webp",
     screenshotVersion: "20260825.1",
     screenshotAlt: "Mustard Seed Church home screen with worship information, a welcome message, visit and sermon actions, and church navigation",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "forest",
-    platforms: [],
-    actions: []
+    accent: "forest"
   },
   {
     id: "dice-and-dice",
-    name: "Dice & Dice: Best Dice",
+    name: "Dicey Dice: 3D Dice Roller",
     category: "Dice roller",
-    description: "Roll a tactile collection of polyhedral dice, a true 100-face die, and a coin in free-moving 3D or focused top-down mode.",
-    icon: "/assets/icons/dice-and-dice.webp",
-    screenshot: "/assets/screenshots/dice-and-dice.webp",
-    screenshotAlt: "Dice & Dice showing two ivory dice settling on a walnut tabletop with 3D and 2D roll controls",
-    status: "coming",
-    statusLabel: "Coming soon",
+    description: "Roll polyhedral dice, a true 100-face D100, and a sculpted coin in 3D or 2D. Customize your tray, save favorite sets, and revisit your last 50 rolls—offline, with no account or purchases.",
+    cardDescription: "Roll dice, D100s, and coins. Save sets and your last 50 rolls.",
+    icon: "/assets/icons/dicey-dice.webp",
+    screenshot: "/assets/screenshots/dicey-dice.webp",
+    screenshotVersion: "20261002.1",
+    screenshotAlt: "Dicey Dice showing a true 100-face D100 and sculpted coin in 2D mode, with dice results, total, settings, and polyhedral dice tray",
     accent: "amber",
-    platforms: [],
-    actions: []
+    supportUrl: "/dice-and-dice/support/",
+    privacyUrl: "/dice-and-dice/privacy/",
+    stores: { appStore: "https://apps.apple.com/us/app/dicey-dice-3d-dice-roller/id6805211632" }
   },
   {
     id: "embrace-the-suck",
@@ -36,26 +33,18 @@ window.APP_CATALOG = [
     icon: "/assets/icons/embrace-the-suck.webp",
     screenshot: "/assets/screenshots/embrace-the-suck.webp",
     screenshotAlt: "Embrace the Suck home screen showing today’s challenge, weekly challenge, progress, and upcoming workouts",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "red",
-    platforms: [],
-    actions: []
+    accent: "red"
   },
   {
     id: "pt-airman",
     name: "PT Airman",
     category: "Fitness readiness",
-    description: "Check USAF fitness scores, practice timed components, follow HAMR cadence, and keep assessment history privately on your device.",
+    description: "Calculate Air Force fitness scores, practice timed events and HAMR cadence, and keep assessment history on your device.",
     icon: "/assets/icons/pt-airman.webp",
-    screenshot: "/assets/screenshots/pt-airman-latest.webp",
-    screenshotVersion: "20260922.2",
-    screenshotAlt: "PT Airman storefront screen showing the current local readiness dashboard and Know Your Score message",
-    status: "coming",
-    statusLabel: "Coming soon",
+    screenshot: "/assets/screenshots/pt-airman-readiness.webp",
+    screenshotAlt: "PT Airman dashboard with readiness and fitness assessment tools",
     accent: "blue",
-    platforms: [],
-    actions: []
+    stores: { appStore: "https://apps.apple.com/us/app/pt-airman/id6804261545" }
   },
   {
     id: "are-you-human",
@@ -65,11 +54,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/are-you-human.png",
     screenshot: "/assets/screenshots/are-you-human.png",
     screenshotAlt: "Are You Human home screen with a suspicious checkbox mascot and Prove It button",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "lime",
-    platforms: [],
-    actions: []
+    accent: "lime"
   },
   {
     id: "road-trip-arcade",
@@ -79,43 +64,31 @@ window.APP_CATALOG = [
     icon: "/assets/icons/road-trip-arcade.webp",
     screenshot: "/assets/screenshots/road-trip-arcade.webp",
     screenshotAlt: "Road Trip Arcade pixel-art daytime highway home screen with five game choices",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "arcade",
-    platforms: [],
-    actions: []
+    accent: "arcade"
   },
   {
     id: "marbles",
     name: "Marbles: Family Board Game",
     category: "Family board game",
-    description: "Roll two dice, race, block, and capture on a premium wooden board against three lively computer opponents.",
+    description: "Roll, race, block, and capture on a wooden board. Play with friends or face computer opponents.",
     icon: "/assets/icons/marbles.webp",
     screenshot: "/assets/screenshots/marbles.webp",
     screenshotVersion: "20260922.2",
     screenshotAlt: "Marbles build 23 local four-player match on the current wooden cross board",
-    status: "coming",
-    statusLabel: "Coming soon",
     accent: "amber",
-    platforms: [],
-    actions: []
+    orientation: "landscape"
   },
   {
     id: "calcspace",
     name: "CalcSpace",
     category: "Everyday utility",
-    description: "Use one, two, or four calculators at once without clearing your work between calculations.",
+    description: "Run up to four calculators side by side, with saved tabs for separate workspaces.",
     icon: "/assets/icons/calcspace.webp",
     screenshot: "/assets/screenshots/calcspace.webp",
     screenshotVersion: "20260824.1",
     screenshotAlt: "CalcSpace calculator chooser with everyday, scientific, conversion, and planning tools",
-    status: "available",
-    statusLabel: "Available now",
     accent: "indigo",
-    platforms: [{ label: "iPhone & iPad", kind: "ios" }],
-    actions: [
-      { label: "View on the App Store", href: "https://apps.apple.com/us/app/calcspace/id6789995674", primary: true }
-    ]
+    stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.multicalc.multiCalc", appStore: "https://apps.apple.com/us/app/calcspace/id6789995674" }
   },
   {
     id: "clay-scorecard",
@@ -126,11 +99,7 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/yawtzee-best-scorecard.webp",
     screenshotVersion: "20260922.2",
     screenshotAlt: "Yawtzee storefront screen showing the current Game Night scorecard home with resume and new scorecard actions",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "clay",
-    platforms: [],
-    actions: []
+    accent: "clay"
   },
   {
     id: "mortgage-calculator",
@@ -141,59 +110,42 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/mortgage-calculator.webp",
     screenshotVersion: "20260824.1",
     screenshotAlt: "Mortgage Calculator Suite home screen with estimate shortcuts and recent estimates",
-    status: "available",
-    statusLabel: "Available now",
     accent: "olive",
-    platforms: [{ label: "iPhone & iPad", kind: "ios" }],
-    actions: [
-      { label: "View on the App Store", href: "https://apps.apple.com/us/app/mortgage-calculator-suite/id6790174039", primary: true }
-    ]
+    stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.theitalians.mortgagecalculator", appStore: "https://apps.apple.com/us/app/mortgage-calculator-suite/id6790174039" }
   },
   {
     id: "deal-analyzer",
     name: "Deal Analyzer Suite",
     category: "Real estate",
-    description: "Evaluate six real-estate strategies with consistent cash-flow, return, financing, and offer metrics.",
+    description: "Compare rental, fix-and-flip, BRRRR, and other real estate deals. Share your analysis as a PDF.",
     icon: "/assets/icons/deal-analyzer.webp",
     screenshot: "/assets/screenshots/deal-analyzer.webp",
     screenshotVersion: "20260824.1",
     screenshotAlt: "Deal Analyzer Suite new-deal screen with six real-estate strategies",
-    status: "coming",
-    statusLabel: "Coming soon",
     accent: "forest",
-    platforms: [],
-    actions: []
+    stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.theitalians.dealanalyzer", appStore: "https://apps.apple.com/us/app/deal-analyzer-suite/id6790182110" }
   },
   {
     id: "dream-journal",
     name: "Dream Journal: AI Analyzer",
     category: "Wellness",
-    description: "Capture dreams in a private journal and explore them through thoughtful AI-guided reflection.",
+    description: "Keep a private dream journal and explore symbols, themes, and prompts through AI-guided reflection.",
     icon: "/assets/icons/dream-journal.webp",
     screenshot: "/assets/screenshots/dream-journal.webp",
     screenshotVersion: "20260824.1",
     screenshotAlt: "Dream Journal home screen with the write-a-dream action and recent journal entries",
-    status: "available",
-    statusLabel: "Available now",
     accent: "lilac",
-    platforms: [{ label: "iPhone & iPad", kind: "ios" }],
-    actions: [
-      { label: "View on the App Store", href: "https://apps.apple.com/us/app/dream-journal-ai-analyzer/id6798083909", primary: true }
-    ]
+    stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.italianbrosco.dreamjournalai", appStore: "https://apps.apple.com/us/app/dream-journal-ai-analyzer/id6798083909" }
   },
   {
     id: "abc-smash",
     name: "ABC Smash: Letter Game",
     category: "Learning",
-    description: "A quick, kid-friendly early-literacy game with spoken letter sounds and playful bug-smashing rounds.",
+    description: "Practice letter recognition and sounds in playful bug-smashing rounds.",
     icon: "/assets/icons/abc-smash.webp",
     screenshot: "/assets/screenshots/abc-smash.webp",
     screenshotAlt: "ABC Smash letter game with a colorful storybook bug in a leafy garden",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "sky",
-    platforms: [],
-    actions: []
+    accent: "sky"
   },
   {
     id: "easy-audio-notes",
@@ -203,11 +155,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/easy-audio-notes.webp",
     screenshot: "/assets/screenshots/easy-audio-notes.webp",
     screenshotAlt: "Easy Audio Notes recording screen with a live timer and waveform",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "coral",
-    platforms: [],
-    actions: []
+    accent: "coral"
   },
   {
     id: "echobeat",
@@ -217,11 +165,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/echobeat.webp",
     screenshot: "/assets/screenshots/echobeat.webp",
     screenshotAlt: "EchoBeat profile screen showing a daily rhythm streak and performance summary",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "violet",
-    platforms: [],
-    actions: []
+    accent: "violet"
   },
   {
     id: "eyes-up",
@@ -231,11 +175,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/eyes-up.webp",
     screenshot: "/assets/screenshots/eyes-up.webp",
     screenshotAlt: "Eyes Up home screen inviting the group to start a screen-free session",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "teal",
-    platforms: [],
-    actions: []
+    accent: "teal"
   },
   {
     id: "hundred",
@@ -245,11 +185,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/hundred.webp",
     screenshot: "/assets/screenshots/hundred.webp",
     screenshotAlt: "Hundred daily game home screen with a 100-point weekend challenge",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "blue",
-    platforms: [],
-    actions: []
+    accent: "blue"
   },
   {
     id: "blackwake-21",
@@ -259,11 +195,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/blackwake-21.webp",
     screenshot: "/assets/screenshots/blackwake-21.jpg",
     screenshotAlt: "Blackwake 21 pixel-art pirate blackjack table with dealer, player cards, totals, and hit, stand, and double actions",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "rose",
-    platforms: [],
-    actions: []
+    accent: "rose"
   },
   {
     id: "pollwar",
@@ -273,25 +205,18 @@ window.APP_CATALOG = [
     icon: "/assets/icons/pollwar.webp",
     screenshot: "/assets/screenshots/pollwar.webp",
     screenshotAlt: "PollWar home screen with quick play, poll creation, room code, and mini-game choices",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "rose",
-    platforms: [],
-    actions: []
+    accent: "rose"
   },
   {
     id: "real-or-ai",
     name: "Real or AI: Daily Challenge",
     category: "Daily game",
-    description: "Judge five carefully selected images, reveal what is real or AI-generated, and compare your accuracy.",
+    description: "Spot AI-generated images in a daily challenge, themed rounds, or live matches with friends.",
     icon: "/assets/icons/real-or-ai.webp",
     screenshot: "/assets/screenshots/real-or-ai.webp",
     screenshotAlt: "Real or AI answer screen revealing an AI-generated modern house image",
-    status: "available",
-    statusLabel: "Available now",
     accent: "amber",
-    platforms: [{ label: "iPhone & iPad", kind: "ios" }],
-    actions: [{ label: "View on the App Store", href: "https://apps.apple.com/us/app/real-or-ai-daily-challenge/id6799536279", primary: true }]
+    stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.italianbros.realorai", appStore: "https://apps.apple.com/us/app/real-or-ai-daily-challenge/id6799536279" }
   },
   {
     id: "super-game",
@@ -301,25 +226,17 @@ window.APP_CATALOG = [
     icon: "/assets/icons/super-game.webp",
     screenshot: "/assets/screenshots/super-game.webp",
     screenshotAlt: "Super Game home screen with create-lobby and join-lobby actions",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "purple",
-    platforms: [],
-    actions: []
+    accent: "purple"
   },
   {
     id: "dont-touch-red",
     name: "Don’t Touch Red",
     category: "Reflex game",
-    description: "Guide a tiny white dot through escalating 30-second waves as each newly introduced color brings its own temporary debuff.",
+    description: "Dodge hazards in 30-second waves as each new color brings a different temporary debuff.",
     icon: "/assets/icons/dont-touch-red.png",
     screenshot: "/assets/screenshots/dont-touch-red-build-4.png",
     screenshotAlt: "Don’t Touch Red home screen with one Play button, compact navigation, and the red-and-white dot mark",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "red",
-    platforms: [],
-    actions: []
+    accent: "red"
   },
   {
     id: "one-more",
@@ -330,11 +247,7 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/one-more.webp",
     screenshotVersion: "20260922.2",
     screenshotAlt: "One More storefront screen showing the current zero score, red plus-one button, save action, and bust chance",
-    status: "coming",
-    statusLabel: "Release updates coming soon",
-    accent: "red",
-    platforms: [],
-    actions: []
+    accent: "red"
   },
   {
     id: "get-in-line",
@@ -344,11 +257,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/get-in-line.png",
     screenshot: "/assets/screenshots/get-in-line-build-11.png",
     screenshotAlt: "Get In Line community insights showing four question-specific global statistics in a two-column layout",
-    status: "coming",
-    statusLabel: "Coming soon",
-    accent: "purple",
-    platforms: [],
-    actions: []
+    accent: "purple"
   },
   {
     id: "tin-wings",
@@ -358,11 +267,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/tin-wings.webp",
     screenshot: "/assets/screenshots/tin-wings.webp",
     screenshotAlt: "Tin Wings clay-style landscape menu with Solo, Online, and Garage actions",
-    status: "coming",
-    statusLabel: "Coming soon",
     accent: "steel",
-    platforms: [],
-    actions: []
+    orientation: "landscape"
   },
   {
     id: "draw-your-defense",
@@ -373,11 +279,7 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/draw-your-defense.webp",
     screenshotVersion: "20260826.1",
     screenshotAlt: "Draw Your Defense opening screen with Pip and the Grab the Crayon action",
-    status: "coming",
-    statusLabel: "Release updates coming soon",
-    accent: "blue",
-    platforms: [],
-    actions: []
+    accent: "blue"
   },
   {
     id: "family-catechism",
@@ -388,11 +290,7 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/family-catechism.webp",
     screenshotVersion: "20260922.1",
     screenshotAlt: "Family Catechism Today screen with a family lesson, review queue, weekly rhythm, and bottom navigation",
-    status: "coming",
-    statusLabel: "Release updates coming soon",
-    accent: "forest",
-    platforms: [],
-    actions: []
+    accent: "forest"
   },
   {
     id: "coast-pt",
@@ -400,59 +298,39 @@ window.APP_CATALOG = [
     category: "Fitness readiness",
     description: "Score Coast Guard fitness events, plan goals, run event timers, and keep assessment history locally with current readiness guidance.",
     icon: "/assets/icons/coast-pt.webp",
-    screenshot: "/assets/screenshots/coast-pt.webp",
-    screenshotVersion: "20260922.1",
-    screenshotAlt: "Coast PT launch artwork with the wave and kettlebell mark on a Coast Guard blue background",
-    status: "coming",
-    statusLabel: "Release updates coming soon",
-    accent: "blue",
-    platforms: [],
-    actions: []
+    screenshot: "/assets/screenshots/coast-pt-setup.webp",
+    screenshotAlt: "Coast PT mission settings with a local profile and first-watch setup",
+    accent: "blue"
   },
   {
     id: "corps-pt",
-    name: "Corps PT",
+    name: "Devil PT",
     category: "Fitness readiness",
-    description: "Calculate Marine Corps PFT and CFT scores, run event timers, track goals, and save local assessment history with 2026 rules.",
-    icon: "/assets/icons/corps-pt.webp",
-    screenshot: "/assets/screenshots/corps-pt.webp",
-    screenshotVersion: "20260922.1",
-    screenshotAlt: "Corps PT launch artwork with a stopwatch, running track, and ammunition can on a dark blue background",
-    status: "coming",
-    statusLabel: "Release updates coming soon",
-    accent: "red",
-    platforms: [],
-    actions: []
+    description: "Estimate Marine Corps PFT and CFT scores, practice timed events, and track assessments offline.",
+    icon: "/assets/icons/devil-pt.webp",
+    screenshot: "/assets/screenshots/devil-pt.webp",
+    screenshotAlt: "Marine Corps fitness readiness dashboard in Devil PT",
+    accent: "red"
   },
   {
     id: "pt-sailor",
-    name: "PT Sailor",
+    name: "Sailor PT",
     category: "Fitness readiness",
-    description: "Prepare for the Navy PFA with local scoring, readiness projections, event timers, saved assessments, and current-cycle guidance.",
-    icon: "/assets/icons/pt-sailor.webp",
-    screenshot: "/assets/screenshots/pt-sailor.webp",
-    screenshotVersion: "20260922.1",
-    screenshotAlt: "PT Sailor score screen with plank and cardio results, projected classification, and local save action",
-    status: "coming",
-    statusLabel: "Release updates coming soon",
-    accent: "steel",
-    platforms: [],
-    actions: []
+    description: "Estimate Navy PFA scores, practice events, and track readiness and assessments offline.",
+    icon: "/assets/icons/sailor-pt.webp",
+    screenshot: "/assets/screenshots/sailor-pt.webp",
+    screenshotAlt: "Navy fitness readiness dashboard in Sailor PT",
+    accent: "steel"
   },
   {
     id: "bright-buds",
-    name: "Bright Buds Learning",
+    name: "Bright Buds",
     category: "Early learning",
     description: "Explore numbers, match colors, meet animals, and practice tracing in a playful first-learning garden made for young children.",
     icon: "/assets/icons/bright-buds.webp",
-    screenshot: "/assets/screenshots/bright-buds.webp",
-    screenshotVersion: "20260922.1",
-    screenshotAlt: "Bright Buds Learning launch artwork on a clean white background",
-    status: "coming",
-    statusLabel: "Release updates coming soon",
-    accent: "lime",
-    platforms: [],
-    actions: []
+    screenshot: "/assets/screenshots/bright-buds-home.webp",
+    screenshotAlt: "Bright Buds learning garden with activities for counting, matching, tracing, and drawing",
+    accent: "lime"
   },
   {
     id: "turnover-ready",
@@ -463,11 +341,29 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/turnover-ready.webp",
     screenshotVersion: "20260922.1",
     screenshotAlt: "Turnover Ready Today screen with continuity coverage, readiness review, and a prompted note",
-    status: "coming",
-    statusLabel: "Release updates coming soon",
-    accent: "teal",
-    platforms: [],
-    actions: []
+    accent: "teal"
+  },
+  {
+    id: "soldier-pt",
+    name: "Soldier PT",
+    category: "Fitness readiness",
+    description: "Estimate Army Fitness Test scores, track readiness, and save assessment history on your device.",
+    icon: "/assets/icons/soldier-pt.webp",
+    screenshot: "/assets/screenshots/soldier-pt.webp",
+    screenshotAlt: "Soldier PT readiness dashboard with Army Fitness Test score and practice shortcuts",
+    accent: "olive"
+  },
+  {
+    id: "mulligan-madness",
+    name: "Mulligan Madness",
+    category: "Golf card game",
+    description: "Draw cards that change how you play each hole and keep score for up to eight golfers on one phone.",
+    icon: "/assets/icons/mulligan-madness.webp",
+    screenshot: "/assets/screenshots/mulligan-madness.webp",
+    screenshotAlt: "Mulligan Madness home screen with actions to start a round and browse the deck",
+    accent: "forest",
+    supportUrl: "/mulligan-madness/support/",
+    privacyUrl: "/mulligan-madness/privacy/"
   },
   {
     id: "ricochet",
@@ -477,19 +373,13 @@ window.APP_CATALOG = [
     icon: "/assets/icons/ricochet.webp",
     screenshot: "/assets/screenshots/ricochet.webp",
     screenshotAlt: "Ricochet room one showing three targets, the aiming guide, remaining shots, and the launch ball",
-    status: "coming",
-    statusLabel: "Release updates coming soon",
-    accent: "lime",
-    platforms: [],
-    actions: []
+    accent: "lime"
   }
 ];
 
 window.orderAppCatalog = (catalog, featuredOrder) => {
-  const rank = { available: 0, coming: 1 };
-  return featuredOrder
-    .map((id, index) => ({ app: catalog.find((item) => item.id === id), index }))
-    .filter(({ app }) => Boolean(app))
-    .sort((left, right) => (rank[left.app.status] ?? 99) - (rank[right.app.status] ?? 99) || left.index - right.index)
-    .map(({ app }) => app);
+  const byId = new Map(catalog.map((app) => [app.id, app]));
+  const ordered = featuredOrder.map((id) => byId.get(id)).filter(Boolean);
+  const released = ordered.filter((app) => app.stores);
+  return [...released, ...ordered.filter((app) => !app.stores)];
 };

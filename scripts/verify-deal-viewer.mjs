@@ -28,6 +28,9 @@ assert.deepEqual(apple.applinks.details, [{
 }, {
   appID: '257M5TM5Z8.com.julesdavid8.tinwings',
   paths: ['/tin-wings/join', '/tin-wings/join/*'],
+}, {
+  appID: '257M5TM5Z8.com.mustardseedchurch.mascoutah',
+  paths: ['/mustard-seed-app/auth/action'],
 }]);
 
 const android = JSON.parse(androidAssociation);

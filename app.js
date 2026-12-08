@@ -8,6 +8,7 @@
     "mortgage-calculator",
     "dream-journal",
     "deal-analyzer",
+    "real-or-ai",
     "mustard-seed-church",
     "family-catechism",
     "dice-and-dice",
@@ -15,11 +16,13 @@
     "pt-airman",
     "coast-pt",
     "corps-pt",
+    "soldier-pt",
     "pt-sailor",
     "are-you-human",
     "get-in-line",
     "road-trip-arcade",
     "marbles",
+    "mulligan-madness",
     "blackwake-21",
     "dont-touch-red",
     "one-more",
@@ -27,7 +30,6 @@
     "easy-audio-notes",
     "echobeat",
     "eyes-up",
-    "real-or-ai",
     "hundred",
     "abc-smash",
     "bright-buds",
@@ -50,47 +52,57 @@
       .replaceAll('"', "&quot;")
       .replaceAll("'", "&#039;");
 
-  const appAction = (app) => {
-    const action = Array.isArray(app.actions) ? app.actions[0] : null;
-    if (app.status === "available" && action) {
-      return `<a class="card-arrow" href="${escapeHtml(action.href)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(action.label)}"><span aria-hidden="true">→</span></a>`;
-    }
-    return `<button class="card-arrow" type="button" data-app-details="${escapeHtml(app.id)}" aria-label="Learn more about ${escapeHtml(app.name)}"><span aria-hidden="true">→</span></button>`;
+  const storeLink = (app, store, label) => `
+    <a class="store-link store-link-${store}" href="${escapeHtml(app.stores[store])}"
+      target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(app.name)} on ${label}">
+      ${label}<span aria-hidden="true">↗</span>
+    </a>`;
+
+  const storeMarkup = (app) => `
+    <div class="app-stores">
+      ${app.stores?.googlePlay
+        ? storeLink(app, "googlePlay", "Google Play")
+        : '<span class="store-coming">Google Play · Coming soon</span>'}
+      ${app.stores?.appStore ? storeLink(app, "appStore", "App Store") : ""}
+    </div>`;
+
+  const appInfoLinks = (app) => {
+    const links = [];
+    if (app.supportUrl) links.push(`<a href="${escapeHtml(app.supportUrl)}" aria-label="${escapeHtml(app.name)} support">Support</a>`);
+    if (app.privacyUrl) links.push(`<a href="${escapeHtml(app.privacyUrl)}" aria-label="${escapeHtml(app.name)} privacy policy">Privacy</a>`);
+    return links.join("");
   };
 
   const cardMarkup = (app) => {
-    const status = app.status === "available" ? "Available on the App Store" : "Release updates coming soon";
-    const imagePriority = priorityIds.has(app.id)
-      ? 'loading="eager" fetchpriority="high"'
-      : 'loading="lazy"';
-    const isLandscape = app.id === "tin-wings" || app.id === "marbles";
-    const screenshotWidth = isLandscape ? 900 : 520;
-    const screenshotHeight = isLandscape ? 414 : 1128;
+    const imageLoading = priorityIds.has(app.id) ? 'loading="eager"' : 'loading="lazy"';
+    const isLandscape = app.orientation === "landscape";
     const screenshotSrc = app.screenshotVersion
       ? `${app.screenshot}?v=${app.screenshotVersion}`
       : app.screenshot;
 
     return `
-      <article class="app-panel accent-${escapeHtml(app.accent)}${isLandscape ? " has-landscape-preview" : ""}">
+      <article class="app-panel accent-${escapeHtml(app.accent)}${isLandscape ? " has-landscape-preview" : ""}" aria-labelledby="title-${escapeHtml(app.id)}">
         <div class="app-summary">
-          <img class="app-icon" src="${escapeHtml(app.icon)}" alt="${escapeHtml(app.name)} app icon" ${imagePriority} width="384" height="384" />
+          <img class="app-icon" src="${escapeHtml(app.icon)}" alt="" ${imageLoading} width="384" height="384" />
           <div class="app-copy">
             <span class="app-category">${escapeHtml(app.category)}</span>
-            <h3>${escapeHtml(app.name)}</h3>
-            <p>${escapeHtml(app.description)}</p>
-            <small><i aria-hidden="true"></i>${escapeHtml(status)}</small>
+            <h3 id="title-${escapeHtml(app.id)}">${escapeHtml(app.name)}</h3>
+            <p>${escapeHtml(app.cardDescription || app.description)}</p>
           </div>
         </div>
-        ${appAction(app)}
-        <figure class="phone-preview${isLandscape ? " phone-preview-landscape" : ""}">
-          <img
-            class="app-screenshot"
-            src="${escapeHtml(screenshotSrc)}"
-            alt="${escapeHtml(app.screenshotAlt)}"
-            ${imagePriority}
-            width="${screenshotWidth}"
-            height="${screenshotHeight}"
-          />
+        <div class="app-actions">
+          ${storeMarkup(app)}
+          <div class="app-info">
+            <button type="button" data-app-details="${escapeHtml(app.id)}" aria-label="About ${escapeHtml(app.name)}">Details</button>
+            ${appInfoLinks(app)}
+          </div>
+        </div>
+        <figure class="app-promo">
+          ${isLandscape ? `<img class="promo-backdrop" src="${escapeHtml(screenshotSrc)}" alt="" ${imageLoading} decoding="async" />` : ""}
+          <div class="phone-preview">
+            <img class="app-screenshot" src="${escapeHtml(screenshotSrc)}"
+              alt="${escapeHtml(app.screenshotAlt)}" ${imageLoading} decoding="async" />
+          </div>
         </figure>
       </article>`;
   };
@@ -116,6 +128,7 @@
   const dialogCategory = document.querySelector("#dialog-category");
   const dialogTitle = document.querySelector("#dialog-title");
   const dialogDescription = document.querySelector("#dialog-description");
+  const dialogStores = document.querySelector("#dialog-stores");
 
   const closeDialog = () => {
     if (dialog && dialog.open) dialog.close();
@@ -130,6 +143,7 @@
       dialogCategory.textContent = app.category;
       dialogTitle.textContent = app.name;
       dialogDescription.textContent = app.description;
+      dialogStores.innerHTML = storeMarkup(app);
       dialog.showModal();
     });
   });
