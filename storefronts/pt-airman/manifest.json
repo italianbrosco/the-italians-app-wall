@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "app": "PT Airman",
+  "verifiedAt": "2026-12-09T17:55-05:00",
+  "listings": [
+    {
+      "store": "app-store",
+      "title": "PT Airman",
+      "url": "https://apps.apple.com/us/app/pt-airman/id6804261545",
+      "country": "US",
+      "locale": "en-US",
+      "appId": "6804261545",
+      "bundleId": "com.ptairman.mobile",
+      "version": "1.1.1",
+      "placements": [
+        {
+          "slot": "app-icon",
+          "label": "Store icon",
+          "evidence": "Public App Store product page",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/app-icon/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/66/17/bf6617de-5b00-665a-300e-374b9a5d00ce/Placeholder.mill/1024x1024Icon.ApSiOS01.png",
+              "sha256": "3211257c91b7e1ea29d4ca7adb5ad8efa819bf68678ec47622292d891ed7975d",
+              "width": 1024,
+              "height": 1024
+            }
+          ]
+        },
+        {
+          "slot": "share-preview",
+          "label": "Link preview image",
+          "evidence": "Public App Store Open Graph metadata",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/share-preview/01.jpg",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/66/17/bf6617de-5b00-665a-300e-374b9a5d00ce/Placeholder.mill/1200x630wa.jpg",
+              "sha256": "477f970ceb6b65dd74f1d29ee48c76fdac12ac6dfec22608f8d01914c7e9a0a6",
+              "width": 1200,
+              "height": 630
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPAD_PRO_3GEN_129",
+          "label": "iPad 13-inch display screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery when displayed",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/80/83/ed8083fd-054c-6364-424c-f13192ea9b9a/01-dashboard.png/2064x2752bb.png",
+              "sha256": "c4fce5f33c444fc824e5c9fb8190cf62d35a9f0b7826bc165ada6175d272954a",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource211/v4/ed/80/83/ed8083fd-054c-6364-424c-f13192ea9b9a/01-dashboard.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/d8/62/4ad86276-d345-865a-7539-df6d5e9bb536/02-score.png/2064x2752bb.png",
+              "sha256": "27d36594272dc7bedd36b59f7cca75125582f607e8443330bf9b4cb12ecbbeb9",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource221/v4/4a/d8/62/4ad86276-d345-865a-7539-df6d5e9bb536/02-score.png"
+            },
+            {
+              "position": 3,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/03.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/43/82/9c43826f-0c04-3a38-8071-0bef6515f0a3/03-live.png/2064x2752bb.png",
+              "sha256": "0c0c88250b456b545ac876fa3f06875016e6464afd22be176474db9ad29946df",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource211/v4/9c/43/82/9c43826f-0c04-3a38-8071-0bef6515f0a3/03-live.png"
+            },
+            {
+              "position": 4,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/04.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/4a/b9/5a4ab93c-bb00-249b-5942-e8ae957ac35e/04-result.png/2064x2752bb.png",
+              "sha256": "a37bf6b1c5a3d47a7eaa32d707121363fd322f78c719668979945b0b90abc46f",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource221/v4/5a/4a/b9/5a4ab93c-bb00-249b-5942-e8ae957ac35e/04-result.png"
+            },
+            {
+              "position": 5,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/05.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/6e/6e/df6e6ef1-9165-d43f-14b3-cddf891d1603/05-history.png/2064x2752bb.png",
+              "sha256": "3cbc4642a45ac23fb0b3ece44ce837b05299ae407800fb6842cbef36a57e93c9",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource221/v4/df/6e/6e/df6e6ef1-9165-d43f-14b3-cddf891d1603/05-history.png"
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPHONE_67",
+          "label": "iPhone 6.7/6.9-inch screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery when displayed",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPHONE_67/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/ff/04/f6ff04f5-1584-9c2e-cf23-df31df66a224/01-know-your-score.png/1320x2868bb.png",
+              "sha256": "b0d3e8e57d58506526a3a2e6ad87642df949971e830c1d52aa45b9cbffb4f127",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource211/v4/f6/ff/04/f6ff04f5-1584-9c2e-cf23-df31df66a224/01-know-your-score.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPHONE_67/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/18/db/9c18db50-8129-1454-35c4-13e3b2861f52/02-check-components.png/1320x2868bb.png",
+              "sha256": "94f553a412c123d610c1bf1b17e7463663118d914b4e6361729102906bb40971",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource211/v4/9c/18/db/9c18db50-8129-1454-35c4-13e3b2861f52/02-check-components.png"
+            },
+            {
+              "position": 3,
+              "file": "app-store/en-US/APP_IPHONE_67/03.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/9d/16/8f9d1643-fd5d-9283-59d6-deee032a07f5/03-live-cadence.png/1320x2868bb.png",
+              "sha256": "052b76986e2f48fc84075f68f7d0da370ec89d754d467e250d6bebeb37850f16",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource211/v4/8f/9d/16/8f9d1643-fd5d-9283-59d6-deee032a07f5/03-live-cadence.png"
+            },
+            {
+              "position": 4,
+              "file": "app-store/en-US/APP_IPHONE_67/04.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/33/65/b83365e3-b6c1-50ac-c827-52c383b59c42/04-local-by-design.png/1320x2868bb.png",
+              "sha256": "968a6f400268c908c9fec962f514a0180fa0221fdf46e8ecf7fb094bb585ea47",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource221/v4/b8/33/65/b83365e3-b6c1-50ac-c827-52c383b59c42/04-local-by-design.png"
+            },
+            {
+              "position": 5,
+              "file": "app-store/en-US/APP_IPHONE_67/05.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/df/05/e0df0508-729b-e257-ed47-40750ad020fc/05-local-history.png/1320x2868bb.png",
+              "sha256": "ec7466fb03b39093b88664e223b1d6a4897339866954dad0fb22165e818df68b",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource211/v4/e0/df/05/e0df0508-729b-e257-ed47-40750ad020fc/05-local-history.png"
+            }
+          ]
+        }
+      ],
+      "emptyScreenshotSlots": [],
+      "webGalleryOrder": [
+        {
+          "device": "iPhone",
+          "files": [
+            "app-store/en-US/APP_IPHONE_67/01.png",
+            "app-store/en-US/APP_IPHONE_67/02.png",
+            "app-store/en-US/APP_IPHONE_67/03.png",
+            "app-store/en-US/APP_IPHONE_67/04.png",
+            "app-store/en-US/APP_IPHONE_67/05.png"
+          ]
+        },
+        {
+          "device": "iPad",
+          "files": [
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/01.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/02.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/03.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/04.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/05.png"
+          ]
+        }
+      ],
+      "appPreviewVideoCount": 0
+    }
+  ]
+}

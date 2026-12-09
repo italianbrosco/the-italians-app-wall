@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "app": "Real or AI: Daily Challenge",
+  "verifiedAt": "2026-12-09T17:55-05:00",
+  "listings": [
+    {
+      "store": "app-store",
+      "title": "Real or AI: Daily Challenge",
+      "url": "https://apps.apple.com/us/app/real-or-ai-daily-challenge/id6799536279",
+      "country": "US",
+      "locale": "en-US",
+      "appId": "6799536279",
+      "bundleId": "com.italianbros.realorai",
+      "version": "1.0.2",
+      "placements": [
+        {
+          "slot": "app-icon",
+          "label": "Store icon",
+          "evidence": "Public App Store product page",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/app-icon/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/24/00/fd240003-4303-bea0-7246-baa6379e30b3/Placeholder.mill/1024x1024Icon.ApSiOS01.png",
+              "sha256": "9db143a237b6e31b1601aa431a27d6834b594f9c824860e1ab830fdb48c7a02e",
+              "width": 1024,
+              "height": 1024
+            }
+          ]
+        },
+        {
+          "slot": "share-preview",
+          "label": "Link preview image",
+          "evidence": "Public App Store Open Graph metadata",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/share-preview/01.jpg",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/24/00/fd240003-4303-bea0-7246-baa6379e30b3/Placeholder.mill/1200x630wa.jpg",
+              "sha256": "991bafed47908016523d342953999514970fd489cbc44b92e5850c73717fee2e",
+              "width": 1200,
+              "height": 630
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPAD_PRO_3GEN_129",
+          "label": "iPad 13-inch display screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery when displayed",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/3d/a6/053da69a-e31d-6197-7eab-cca7b4c5d0cc/01-trust-your-eyes.png/2064x2752bb.png",
+              "sha256": "e411c885fb3383f80ef61c2616a23eae81a8d7c0cb60dfd3e701cf3de2bd244c",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource211/v4/05/3d/a6/053da69a-e31d-6197-7eab-cca7b4c5d0cc/01-trust-your-eyes.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/44/16/bb441668-d908-3aa0-8a5f-cc180626ce7c/02-spot-the-tell.png/2064x2752bb.png",
+              "sha256": "e5f6de10357a44ea21ef19c26e9b7d18acba0b0c9d0ff6ca022b8ff2319b7fa9",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource211/v4/bb/44/16/bb441668-d908-3aa0-8a5f-cc180626ce7c/02-spot-the-tell.png"
+            },
+            {
+              "position": 3,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/03.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/58/7b/67587b2b-e766-ca49-7991-a2596f800681/03-reveal-the-truth.png/2064x2752bb.png",
+              "sha256": "d9adc0db29cbd7371d03f8e6b1260ab8dc0361b62984369fec23536db2fe6cbc",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource221/v4/67/58/7b/67587b2b-e766-ca49-7991-a2596f800681/03-reveal-the-truth.png"
+            },
+            {
+              "position": 4,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/04.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/90/53/b19053f4-aa3c-f459-2c4e-2ff08d8f171b/04-climb-the-ranks.png/2064x2752bb.png",
+              "sha256": "64b0865953d67bf8c80f3da15c524494fbabc628abf63d1326d78b2bf13882b6",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource221/v4/b1/90/53/b19053f4-aa3c-f459-2c4e-2ff08d8f171b/04-climb-the-ranks.png"
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPHONE_65",
+          "label": "iPhone 6.5-inch screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery when displayed",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPHONE_65/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/6f/1a/646f1a0a-aa4d-2fe9-21b3-0e95970707e0/01-trust-your-eyes.png/1242x2688bb.png",
+              "sha256": "d217d29f5a24eceee6d3554cd2e98396369467d3ca54213d61e58ad6768fe596",
+              "width": 1242,
+              "height": 2688,
+              "storefrontId": "PurpleSource221/v4/64/6f/1a/646f1a0a-aa4d-2fe9-21b3-0e95970707e0/01-trust-your-eyes.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPHONE_65/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/19/00/bc190092-babf-9c81-903b-32d39b1160be/02-spot-the-tell.png/1242x2688bb.png",
+              "sha256": "df958e869358edf9c2255d5c2067cc22dcff183fc1af04b8505626553e58278c",
+              "width": 1242,
+              "height": 2688,
+              "storefrontId": "PurpleSource211/v4/bc/19/00/bc190092-babf-9c81-903b-32d39b1160be/02-spot-the-tell.png"
+            },
+            {
+              "position": 3,
+              "file": "app-store/en-US/APP_IPHONE_65/03.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/53/39/18533967-c815-938e-c7d9-30c7a9becf72/03-reveal-the-truth.png/1242x2688bb.png",
+              "sha256": "a3c768794ac3ec20755e24f01f5bda1ceac34c71bc64626247ade5bbd0b27be4",
+              "width": 1242,
+              "height": 2688,
+              "storefrontId": "PurpleSource221/v4/18/53/39/18533967-c815-938e-c7d9-30c7a9becf72/03-reveal-the-truth.png"
+            },
+            {
+              "position": 4,
+              "file": "app-store/en-US/APP_IPHONE_65/04.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/0d/31/350d31a6-54c5-805d-85db-0b17b6c0d43d/04-climb-the-ranks.png/1242x2688bb.png",
+              "sha256": "1c9e3a4181054eb486f8348d74687eede5871f7fce91854d6b58a3459d65f97e",
+              "width": 1242,
+              "height": 2688,
+              "storefrontId": "PurpleSource211/v4/35/0d/31/350d31a6-54c5-805d-85db-0b17b6c0d43d/04-climb-the-ranks.png"
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPHONE_67",
+          "label": "iPhone 6.7/6.9-inch screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery when displayed",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPHONE_67/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/fu8-9LRRTK08zFRwOnx3MQ/1320x2868bb.png",
+              "sha256": "f1f326a51331ff35db98173b26869cdd9864121ab232ad24bdc5055e8e5867ac",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource221/v4/a7/66/9c/a7669c31-b44e-e361-be8b-6c943603d002/01-trust-your-eyes.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPHONE_67/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/XwtiP9BOlUJdZj8zb0f1ww/1320x2868bb.png",
+              "sha256": "a7a2a02d61d759a9b41ede54099eb220e6e3c6e14634397837112a5c26307c89",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource211/v4/28/a6/77/28a67711-fa05-4539-327a-b1bdac9fba46/02-spot-the-tell.png"
+            },
+            {
+              "position": 3,
+              "file": "app-store/en-US/APP_IPHONE_67/03.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/X2BgvyZC4qIDmLPQg4zG-w/1320x2868bb.png",
+              "sha256": "3dfa20088bd887b81665a21716e8e4aa03df52e95459121cfb804ed1b2689878",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource221/v4/d3/23/bb/d323bb44-2540-af78-2155-3e8b8875d29a/03-reveal-the-truth.png"
+            },
+            {
+              "position": 4,
+              "file": "app-store/en-US/APP_IPHONE_67/04.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/fDg_vkwc1N21I_ApJhH2Qg/1320x2868bb.png",
+              "sha256": "d97a5054b28dfb587ff0963b562e88c5e1727ce8c56f1387e8d9fbe6365ed4b9",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource221/v4/7a/48/d6/7a48d69f-07c0-2859-fa3a-aeaf25e97609/04-climb-the-ranks.png"
+            }
+          ]
+        }
+      ],
+      "emptyScreenshotSlots": [],
+      "webGalleryOrder": [
+        {
+          "device": "iPhone",
+          "files": [
+            "app-store/en-US/APP_IPHONE_65/01.png",
+            "app-store/en-US/APP_IPHONE_65/02.png",
+            "app-store/en-US/APP_IPHONE_65/03.png",
+            "app-store/en-US/APP_IPHONE_65/04.png"
+          ]
+        },
+        {
+          "device": "iPad",
+          "files": [
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/01.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/02.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/03.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/04.png"
+          ]
+        }
+      ],
+      "appPreviewVideoCount": 0
+    },
+    {
+      "store": "google-play",
+      "title": "Real or AI: Daily Challenge",
+      "url": "https://play.google.com/store/apps/details?id=com.italianbros.realorai&hl=en_US&gl=US",
+      "country": "US",
+      "locale": "en-US",
+      "packageName": "com.italianbros.realorai",
+      "releaseName": "Real or AI 1.0.1 (4)",
+      "versionCodes": [
+        4
+      ],
+      "placements": [
+        {
+          "slot": "icon",
+          "label": "Store listing icon",
+          "evidence": "Public Play listing",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/icon/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pQy1t4gKEuy413HtYbBxNSnUrzY8mY6uOCt0--jrSu-A52tFpEHKsc-JLRjq64UPklArEnt1BRpflGHepMPNBYE=s0",
+              "sha256": "65a8651d27e1e54198984bcd1ced3df4557a2e28f20adc3fb4e166492dd2b229",
+              "width": 512,
+              "height": 512
+            }
+          ]
+        },
+        {
+          "slot": "featureGraphic",
+          "label": "Feature graphic",
+          "evidence": "Public Play listing",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/featureGraphic/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/vZ_Qee3ySPPv4folOJciKbkzfcjnd_yqknG3JXpf3dqnAf9PhZUnkOUgNGOp_x5jykrxJmzVPRnTgHMXhAYKpw=s0",
+              "sha256": "5ba4a16293b3bdb39f90226f2fde758bf3207ee8b4dbea79d4ff8a5a1acb6625",
+              "width": 1024,
+              "height": 500
+            }
+          ]
+        },
+        {
+          "slot": "phoneScreenshots",
+          "label": "Phone screenshots",
+          "evidence": "Public Play gallery order and sole configured screenshot placement",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/phoneScreenshots/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/7T7DzwQ3hHmHKiAlhh9cgQ-mXM4XuQIRIXnfMnnDxqLVgajtoVDbrOWQRnW9mDAHFo1poGNlFB7CIihnSaPPOw=s0",
+              "sha256": "7afd2a822782af60fa0a6a5dbb6085c54afad2b1ae41aede8799e8d0521b3085",
+              "width": 1080,
+              "height": 1920
+            },
+            {
+              "position": 2,
+              "file": "google-play/en-US/phoneScreenshots/02.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/MvdnzhdNdDXMipZpQCvDcZNJYKn-qQwDsewLxYAxG9zeGq-BYE_V5wwcAcIOJb6r872DFglARM6ApKiYYT62R-Y=s0",
+              "sha256": "fa9203de4f53196eb02f01ecb922f4fb02ac0b6592223408409c1e49ee2bcf1e",
+              "width": 1080,
+              "height": 1920
+            },
+            {
+              "position": 3,
+              "file": "google-play/en-US/phoneScreenshots/03.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/vm-5EdQ9l5FzkCQfr2K7YHChneL3dQnYqwglTBqAFM0Chqxt6VwX0WtAo7U4pPgpi7Wr5H333S-BKEthLzc8jQ=s0",
+              "sha256": "d667a1c1a7a8d277ade695fa1a83feac110ef279b350002fc975492e39af4c42",
+              "width": 1080,
+              "height": 1920
+            },
+            {
+              "position": 4,
+              "file": "google-play/en-US/phoneScreenshots/04.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/lLDV_ZpWKF5c88KJNsDPllhL_0RoNsfVdRwGo60eyTJS3Jci1j5bZ-LUvzNlyMzWLOsV_SwbD7_VX6SBGbYd=s0",
+              "sha256": "3b117b374ec0e6befb5ff17f3be4ffc4c4c8dd24e2566186855dc7cb59299f9b",
+              "width": 1080,
+              "height": 1920
+            }
+          ]
+        }
+      ],
+      "webGalleryOrder": [
+        {
+          "device": "Web gallery",
+          "files": [
+            "google-play/en-US/phoneScreenshots/01.png",
+            "google-play/en-US/phoneScreenshots/02.png",
+            "google-play/en-US/phoneScreenshots/03.png",
+            "google-play/en-US/phoneScreenshots/04.png"
+          ]
+        }
+      ],
+      "promoVideoCount": 0
+    }
+  ]
+}

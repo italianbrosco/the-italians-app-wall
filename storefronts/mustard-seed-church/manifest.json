@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "app": "Mustard Seed Church",
+  "verifiedAt": "2026-12-09T17:55-05:00",
+  "listings": [
+    {
+      "store": "google-play",
+      "title": "Mustard Seed Church",
+      "url": "https://play.google.com/store/apps/details?id=com.mustardseedchurch.mascoutah&hl=en_US&gl=US",
+      "country": "US",
+      "locale": "en-US",
+      "packageName": "com.mustardseedchurch.mascoutah",
+      "releaseName": "8 (1.0)",
+      "versionCodes": [
+        8
+      ],
+      "placements": [
+        {
+          "slot": "icon",
+          "label": "Store listing icon",
+          "evidence": "Public Play listing",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/icon/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/7AnVhVyhnsAmk1efPfRotd4ufuJjbOvxpluR8MGfr1458AjaeQWkuAljCTyoOM_I6NqKsEpsJ2ncFiIIILnd8sI=s0",
+              "sha256": "1faedc95e66839b20bbd67bd0608842496ffd0ef66b93d15efe55e1a3c94b6c4",
+              "width": 512,
+              "height": 512
+            }
+          ]
+        },
+        {
+          "slot": "featureGraphic",
+          "label": "Feature graphic",
+          "evidence": "Public Play listing and matching Publisher asset",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/featureGraphic/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZPdEKMCIhl1ZqCNHDBYlsarlIIxwUC-FWx72FDV5Uy6mSAAP1NtOo-n7b2zeJAvCl1DsGaoYVpte3iXDGwVJdaY2yV23I=s0",
+              "sha256": "f9637f8b724a07113efa675a7e15c82878bbab75b8cdfc4d7e00e26408d66636",
+              "width": 1024,
+              "height": 500
+            }
+          ]
+        },
+        {
+          "slot": "phoneScreenshots",
+          "label": "Phone screenshots",
+          "evidence": "Public Play gallery order and sole configured screenshot placement",
+          "assets": [
+            {
+              "position": 1,
+              "file": "google-play/en-US/phoneScreenshots/01.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/U6SeADfHLsI-3ZX9wOfBywFytZ_BiRLACW43KZLODQ6HhODz6jzSkOBou0T2NoW4umQeDcomVgR_gycKjFHCvQ=s0",
+              "sha256": "08f0d9c2cf5810dcd600502f939f6726ca7bc8f462f273fdde1644e068033fa6",
+              "width": 1080,
+              "height": 2340
+            },
+            {
+              "position": 2,
+              "file": "google-play/en-US/phoneScreenshots/02.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/_7LFm3-YsEC5ut883JTdEs9WQwTci9nIDtGaGR3BMoOjPbVrf7oU8PG9DxDsAaRpbq8c7udvsHtGUGSjl3MAPBA=s0",
+              "sha256": "4b6386a842c47913c5c9a5b5fba3189b54d8fc5c8a16856f2bfd5d77e87c106c",
+              "width": 1080,
+              "height": 2340
+            },
+            {
+              "position": 3,
+              "file": "google-play/en-US/phoneScreenshots/03.png",
+              "sourceUrl": "https://play-lh.googleusercontent.com/PpL88dh8USgmDtFZgQH0U_qaCDefduHEp4Ef2X8eJu-IHclWj3fwbXqnAxevv4u2shblsxql9ToWyfWTNJaoiw=s0",
+              "sha256": "8c049da94c8ffe421fe5eef2ba2e5334b13ae6ea25e1d91a7e6857e1da02c0db",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ],
+      "webGalleryOrder": [
+        {
+          "device": "Web gallery",
+          "files": [
+            "google-play/en-US/phoneScreenshots/01.png",
+            "google-play/en-US/phoneScreenshots/02.png",
+            "google-play/en-US/phoneScreenshots/03.png"
+          ]
+        }
+      ],
+      "promoVideoCount": 0
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "app": "Dicey Dice: 3D Dice Roller",
+  "verifiedAt": "2026-12-09T17:55-05:00",
+  "listings": [
+    {
+      "store": "app-store",
+      "title": "Dicey Dice: 3D Dice Roller",
+      "url": "https://apps.apple.com/us/app/dicey-dice-3d-dice-roller/id6805211632",
+      "country": "US",
+      "locale": "en-US",
+      "appId": "6805211632",
+      "bundleId": "com.italianbrosco.diceanddice",
+      "version": "1.0.0",
+      "placements": [
+        {
+          "slot": "app-icon",
+          "label": "Store icon",
+          "evidence": "Public App Store product page",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/app-icon/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/58/5b/f3585b9d-db07-cac2-0729-8f7394dc3520/Placeholder.mill/1024x1024Icon.ApSiOS01.png",
+              "sha256": "f4cc5a71089ad2777535fd291feec35d54ef93e68ae0a033dafdf1c77d33e0f7",
+              "width": 1024,
+              "height": 1024
+            }
+          ]
+        },
+        {
+          "slot": "share-preview",
+          "label": "Link preview image",
+          "evidence": "Public App Store Open Graph metadata",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/share-preview/01.jpg",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/58/5b/f3585b9d-db07-cac2-0729-8f7394dc3520/Placeholder.mill/1200x630wa.jpg",
+              "sha256": "f9867410a177542ec074d27e0b3d1614daa04bf16b293ce5baf769f06f95afb0",
+              "width": 1200,
+              "height": 630
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPHONE_67",
+          "label": "iPhone 6.7/6.9-inch screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery when displayed",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPHONE_67/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/82/b8/f282b87e-387e-b15f-98cf-c84664719c75/01-variety.png/1290x2796bb.png",
+              "sha256": "550b1ecc097d0b1362d244fc54e57dd09c0a1543268f83e977f356a0c4f4a322",
+              "width": 1290,
+              "height": 2796,
+              "storefrontId": "PurpleSource211/v4/f2/82/b8/f282b87e-387e-b15f-98cf-c84664719c75/01-variety.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPHONE_67/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/0e/cc/7f0eccec-284f-3201-5c59-88ec31db38ad/02-d100-coin.png/1290x2796bb.png",
+              "sha256": "232e096b25effc8dcdda7cd28f7a382ed6d8534c50fe82eaf38d3ca5925758d5",
+              "width": 1290,
+              "height": 2796,
+              "storefrontId": "PurpleSource211/v4/7f/0e/cc/7f0eccec-284f-3201-5c59-88ec31db38ad/02-d100-coin.png"
+            },
+            {
+              "position": 3,
+              "file": "app-store/en-US/APP_IPHONE_67/03.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/a5/59/24a55921-9190-270f-2d06-d5e068288c2d/03-2d-spin.png/1290x2796bb.png",
+              "sha256": "8c9de5605bb093bae48ee0bb973eb0d6382a50d740c9f7f342505dd683e6d9c2",
+              "width": 1290,
+              "height": 2796,
+              "storefrontId": "PurpleSource221/v4/24/a5/59/24a55921-9190-270f-2d06-d5e068288c2d/03-2d-spin.png"
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPAD_PRO_3GEN_129",
+          "label": "iPad 13-inch display screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery when displayed",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/28/a2/3c28a2e1-1010-39dc-550e-984d038ea6d2/01-variety.png/2064x2752bb.png",
+              "sha256": "3e908cf04848633175f3724cd3cc2ad83c22d34ce827d8eec548799d7f226cc9",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource221/v4/3c/28/a2/3c28a2e1-1010-39dc-550e-984d038ea6d2/01-variety.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPAD_PRO_3GEN_129/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/97/3c/11973c18-3638-c26d-1a07-677eecbcb1a7/02-settings.png/2064x2752bb.png",
+              "sha256": "813dc1c899980927d6b7c50159f8a8d0a4c8cb22e032943435cdd22f99e158c1",
+              "width": 2064,
+              "height": 2752,
+              "storefrontId": "PurpleSource211/v4/11/97/3c/11973c18-3638-c26d-1a07-677eecbcb1a7/02-settings.png"
+            }
+          ]
+        }
+      ],
+      "emptyScreenshotSlots": [],
+      "webGalleryOrder": [
+        {
+          "device": "iPhone",
+          "files": [
+            "app-store/en-US/APP_IPHONE_67/01.png",
+            "app-store/en-US/APP_IPHONE_67/02.png",
+            "app-store/en-US/APP_IPHONE_67/03.png"
+          ]
+        },
+        {
+          "device": "iPad",
+          "files": [
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/01.png",
+            "app-store/en-US/APP_IPAD_PRO_3GEN_129/02.png"
+          ]
+        }
+      ],
+      "appPreviewVideoCount": 0
+    }
+  ]
+}

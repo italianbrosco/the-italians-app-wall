@@ -9,6 +9,10 @@ This repository is the source for [ItalianBrosCo.com](https://italianbrosco.com/
 - `catalog.js` is the source of truth for public app names, descriptions, verified production-store states, and release links.
 - `assets/icons/` contains web-sized copies of the current production app icons.
 
+## Current storefronts
+
+Open the [Italian Bros storefront galleries](storefronts/README.md) for the live App Store and Google Play images, device placements, and screenshot order. Follow the [storefront update instructions](storefronts/README.md#keep-snapshots-current) whenever published media changes. Use the site deployment steps below for changes to the website.
+
 ## Update the catalog
 
 1. Verify each release state from a primary store source. Only public production App Store and Google Play product pages may be linked.
