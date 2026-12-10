@@ -5,9 +5,10 @@ window.APP_CATALOG = [
     category: "Church community",
     description: "Explore worship times, beliefs, leadership, giving, sermons, and member resources for Mustard Seed Church in Mascoutah, Illinois.",
     icon: "/assets/icons/mustard-seed-church.png",
-    screenshot: "/assets/screenshots/mustard-seed-church-build26.webp",
+    screenshot: "/assets/screenshots/mustard-seed-church-google-play.webp",
     screenshotAlt: "Mustard Seed Church home screen with worship details, plan-a-visit and sermon links",
-    accent: "forest"
+    accent: "forest",
+    stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.mustardseedchurch.mascoutah" }
   },
   {
     id: "dice-and-dice",

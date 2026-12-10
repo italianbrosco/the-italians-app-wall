@@ -74,3 +74,9 @@ Updated December 7, 2026
 | --- | --- |
 | `marbles-build40-full-board.webp` | Build 40 Unreal play session `Dice Closeup QA/wide/Board-01.png`. The entire frame is preserved, including the board and controls. |
 | `pt-airman-build8-readiness.webp` | Fresh iPhone Simulator capture built from the archived App Store 1.1.0 (8) release source, revision `2456108`. The screen shows the profile selector and readiness dashboard. |
+
+## December 10 storefront refresh
+
+| Showcase asset | Source |
+| --- | --- |
+| `mustard-seed-church-google-play.webp` | First phone screenshot from the live U.S. Google Play listing, resized for the showcase from the [archived storefront image](../../storefronts/mustard-seed-church/google-play/en-US/phoneScreenshots/01.png). |

@@ -17,7 +17,7 @@ curl -fsSL "$BASE_URL/assets/brand/italian-bros-crest-transparent.png" -o "$TMP_
 curl -fsSL "$BASE_URL/assets/brand/italian-bros-wordmark.png" -o "$TMP_DIR/italian-bros-wordmark.png"
 curl -fsSL "$BASE_URL/assets/brand/italian-bros-support-transparent.png" -o "$TMP_DIR/italian-bros-support-transparent.png"
 curl -fsSL "$BASE_URL/assets/icons/mustard-seed-church.png" -o "$TMP_DIR/mustard-seed-church.png"
-curl -fsSL "$BASE_URL/assets/screenshots/mustard-seed-church.webp?v=20260825.1" -o "$TMP_DIR/mustard-seed-church.webp"
+curl -fsSL "$BASE_URL/assets/screenshots/mustard-seed-church-google-play.webp" -o "$TMP_DIR/mustard-seed-church-google-play.webp"
 for screenshot in calcspace mortgage-calculator dream-journal deal-analyzer; do
   curl -fsSL "$BASE_URL/assets/screenshots/$screenshot.webp?v=20260824.1" -o "$TMP_DIR/$screenshot.webp"
 done
@@ -86,7 +86,7 @@ cmp -s "$ROOT/assets/brand/italian-bros-crest-transparent.png" "$TMP_DIR/italian
 cmp -s "$ROOT/assets/brand/italian-bros-wordmark.png" "$TMP_DIR/italian-bros-wordmark.png"
 cmp -s "$ROOT/assets/brand/italian-bros-support-transparent.png" "$TMP_DIR/italian-bros-support-transparent.png"
 cmp -s "$ROOT/assets/icons/mustard-seed-church.png" "$TMP_DIR/mustard-seed-church.png"
-cmp -s "$ROOT/assets/screenshots/mustard-seed-church.webp" "$TMP_DIR/mustard-seed-church.webp"
+cmp -s "$ROOT/assets/screenshots/mustard-seed-church-google-play.webp" "$TMP_DIR/mustard-seed-church-google-play.webp"
 for retired_asset in three-brothers-fountain.png three-brothers-fountain.webp three-brothers-ink.webp; do
   if curl -fsS -o /dev/null "$BASE_URL/assets/brand/$retired_asset" 2>/dev/null; then
     printf 'Retired three-brothers artwork is still publicly served: %s\n' "$retired_asset" >&2
