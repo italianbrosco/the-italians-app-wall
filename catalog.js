@@ -8,7 +8,10 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/mustard-seed-church-google-play.webp",
     screenshotAlt: "Mustard Seed Church home screen with worship details, plan-a-visit and sermon links",
     accent: "forest",
-    stores: { googlePlay: "https://play.google.com/store/apps/details?id=com.mustardseedchurch.mascoutah" }
+    stores: {
+      googlePlay: "https://play.google.com/store/apps/details?id=com.mustardseedchurch.mascoutah",
+      appStore: "https://apps.apple.com/us/app/mustard-seed-church/id6805641084"
+    }
   },
   {
     id: "dice-and-dice",

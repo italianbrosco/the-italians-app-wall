@@ -1,8 +1,94 @@
 {
   "schemaVersion": 1,
   "app": "Mustard Seed Church",
-  "verifiedAt": "2026-12-09T17:55-05:00",
+  "verifiedAt": "2026-12-11T16:08-06:00",
   "listings": [
+    {
+      "store": "app-store",
+      "title": "Mustard Seed Church",
+      "url": "https://apps.apple.com/us/app/mustard-seed-church/id6805641084",
+      "country": "US",
+      "locale": "en-US",
+      "appId": "6805641084",
+      "bundleId": "com.mustardseedchurch.mascoutah",
+      "version": "1.0",
+      "placements": [
+        {
+          "slot": "app-icon",
+          "label": "Store icon",
+          "evidence": "Public App Store product page",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/app-icon/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/17/ea/4417ea45-2fd5-f8ce-13fe-aeca0a2dd9fc/Placeholder.mill/1024x1024Icon.ApSiOS01.png",
+              "sha256": "06007f1515a516cd8beef688f88d083dc3cbb1c3d9b3d00e8bacc9a8db04ce58",
+              "width": 1024,
+              "height": 1024
+            }
+          ]
+        },
+        {
+          "slot": "share-preview",
+          "label": "Link preview image",
+          "evidence": "Public App Store Open Graph metadata",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/share-preview/01.jpg",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/17/ea/4417ea45-2fd5-f8ce-13fe-aeca0a2dd9fc/Placeholder.mill/1200x630wa.jpg",
+              "sha256": "64698727fff7e205d705f1a5dfdd178e39336089932ba473b29d802b4f06c897",
+              "width": 1200,
+              "height": 630
+            }
+          ]
+        },
+        {
+          "slot": "APP_IPHONE_67",
+          "label": "iPhone 6.9-inch display screenshots",
+          "evidence": "App Store Connect released iOS version and public gallery",
+          "assets": [
+            {
+              "position": 1,
+              "file": "app-store/en-US/APP_IPHONE_67/01.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/75/e7/4e75e73c-7c4d-0e0b-5565-77124e1ccd29/01-home.png/1320x2868bb.png",
+              "sha256": "ac1a3a51002c1f6de316c66376ba43b20ea9bff48ffbf93aa70198596a1862d7",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource221/v4/4e/75/e7/4e75e73c-7c4d-0e0b-5565-77124e1ccd29/01-home.png"
+            },
+            {
+              "position": 2,
+              "file": "app-store/en-US/APP_IPHONE_67/02.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/ec/21/20ec21fb-54d8-05d0-1478-7d0040712f6c/02-beliefs.png/1320x2868bb.png",
+              "sha256": "c3b5506ecb618596c4ddce26e1b69da6997158c777707d56ccdd60436f19c966",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource221/v4/20/ec/21/20ec21fb-54d8-05d0-1478-7d0040712f6c/02-beliefs.png"
+            },
+            {
+              "position": 3,
+              "file": "app-store/en-US/APP_IPHONE_67/03.png",
+              "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/5b/f5/255bf5ea-6d36-5311-875d-0c83101ec6bd/03-sermons.png/1320x2868bb.png",
+              "sha256": "54efc29b4b15bb4937ddd7d763d12241e47da3bcf4d9d9a8b334c462477dd84d",
+              "width": 1320,
+              "height": 2868,
+              "storefrontId": "PurpleSource221/v4/25/5b/f5/255bf5ea-6d36-5311-875d-0c83101ec6bd/03-sermons.png"
+            }
+          ]
+        }
+      ],
+      "webGalleryOrder": [
+        {
+          "device": "iPhone",
+          "files": [
+            "app-store/en-US/APP_IPHONE_67/01.png",
+            "app-store/en-US/APP_IPHONE_67/02.png",
+            "app-store/en-US/APP_IPHONE_67/03.png"
+          ]
+        }
+      ]
+    },
     {
       "store": "google-play",
       "title": "Mustard Seed Church",

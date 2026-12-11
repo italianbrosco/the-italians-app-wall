@@ -2,7 +2,7 @@
 
 Use these galleries to review the media customers see on the live [Apple App Store](https://apps.apple.com/us/developer/austin-ciminillo/id6789995676) and [Google Play](https://play.google.com/store/apps/developer?id=Italian+Bros+Co&hl=en_US&gl=US) listings. Each gallery links to the storefront and its manifest with source URLs, dimensions, file hashes, device slots, and display order.
 
-Verified December 9, 2026. The inventory covers 8 apps across 7 Apple App Store and 6 Google Play listings. It includes 128 images from the U.S. storefronts and the published version's English (U.S.) device placements.
+The inventory covers 8 apps across 8 Apple App Store and 6 Google Play listings. It includes 133 images from the U.S. storefronts and the published versions’ English (U.S.) device placements. Each gallery shows its verification date.
 
 | App | Snapshot | App Store | Google Play |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ Verified December 9, 2026. The inventory covers 8 apps across 7 Apple App Store 
 | Dicey Dice: 3D Dice Roller | [Media and placements](./dicey-dice/README.md) | [Live listing](https://apps.apple.com/us/app/dicey-dice-3d-dice-roller/id6805211632) | — |
 | Dream Journal: AI Analyzer | [Media and placements](https://github.com/italianbrosco/dream-journal-support/tree/main/storefront) | [Live listing](https://apps.apple.com/us/app/dream-journal-ai-analyzer/id6798083909) | [Live listing](https://play.google.com/store/apps/details?id=com.italianbrosco.dreamjournalai&hl=en_US&gl=US) |
 | Mortgage Calculator Suite | [Media and placements](https://github.com/italianbrosco/mortgage-calculator-support/tree/main/storefront) | [Live listing](https://apps.apple.com/us/app/mortgage-calculator-suite/id6790174039) | [Live listing](https://play.google.com/store/apps/details?id=com.theitalians.mortgagecalculator&hl=en_US&gl=US) |
-| Mustard Seed Church | [Media and placements](./mustard-seed-church/README.md) | — | [Live listing](https://play.google.com/store/apps/details?id=com.mustardseedchurch.mascoutah&hl=en_US&gl=US) |
+| Mustard Seed Church | [Media and placements](./mustard-seed-church/README.md) | [Live listing](https://apps.apple.com/us/app/mustard-seed-church/id6805641084) | [Live listing](https://play.google.com/store/apps/details?id=com.mustardseedchurch.mascoutah&hl=en_US&gl=US) |
 | PT Airman | [Media and placements](./pt-airman/README.md) | [Live listing](https://apps.apple.com/us/app/pt-airman/id6804261545) | — |
 | Real or AI: Daily Challenge | [Media and placements](./real-or-ai/README.md) | [Live listing](https://apps.apple.com/us/app/real-or-ai-daily-challenge/id6799536279) | [Live listing](https://play.google.com/store/apps/details?id=com.italianbros.realorai&hl=en_US&gl=US) |
 
