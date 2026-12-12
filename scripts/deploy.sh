@@ -30,6 +30,7 @@ esac
 rsync -az \
   index.html styles.css catalog.js app.js app-ads.txt \
   .well-known assets debug abc-smash are-you-human blackwake-21 clay-scorecard dice-and-dice dont-touch-red draw-your-defense embrace-the-suck marbles one-more pt-airman mulligan-madness real-or-ai ricochet road-trip-arcade tin-wings underworld-21 dealanalyzer yawtzee family-catechism food-glorious-food-demo \
+  soldier-pt sailor-pt devil-pt coast-pt \
   "$REMOTE:$REMOTE_STAGE/"
 
 ssh "$REMOTE" "set -eu
@@ -77,6 +78,10 @@ ssh "$REMOTE" "set -eu
   sudo rsync -a --delete '$REMOTE_STAGE/food-glorious-food-demo/' '$TARGET/food-glorious-food-demo/'
   sudo chmod -R a+rX '$TARGET/.well-known' '$TARGET/assets' '$TARGET/debug' '$TARGET/abc-smash' '$TARGET/are-you-human' '$TARGET/blackwake-21' '$TARGET/clay-scorecard' '$TARGET/dice-and-dice' '$TARGET/dont-touch-red' '$TARGET/draw-your-defense' '$TARGET/embrace-the-suck' '$TARGET/marbles' '$TARGET/one-more' '$TARGET/pt-airman' '$TARGET/mulligan-madness' '$TARGET/real-or-ai' '$TARGET/ricochet' '$TARGET/road-trip-arcade' '$TARGET/tin-wings' '$TARGET/underworld-21' '$TARGET/dealanalyzer' '$TARGET/yawtzee' '$TARGET/family-catechism'
   sudo chmod -R a+rX '$TARGET/food-glorious-food-demo'
+  for app in soldier-pt sailor-pt devil-pt coast-pt; do
+    sudo install -d -m 755 '$TARGET/'"\$app"'/privacy'
+    sudo install -m 644 '$REMOTE_STAGE/'"\$app"'/privacy/index.html' '$TARGET/'"\$app"'/privacy/index.html'
+  done
 "
 
 printf 'Deployed Italian Bros showcase to %s:%s (backup %s/%s).\n' "$REMOTE" "$TARGET" "$BACKUP_ROOT" "$STAMP"
