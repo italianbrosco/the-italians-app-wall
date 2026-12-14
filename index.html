@@ -16,8 +16,9 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://italianbrosco.com/" />
     <title>Italian Bros — Independent product studio</title>
+    <link rel="canonical" href="https://italianbrosco.com/" />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/styles.css?v=20261207.3" />
+    <link rel="stylesheet" href="/styles.css?v=20261213.1" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -38,33 +39,48 @@
       <img class="brand-wordmark" src="/assets/brand/italian-bros-wordmark.png" alt="Italian Bros Co." width="720" height="180" />
 
       <nav class="site-nav" aria-label="Page links">
-        <a href="#apps">Apps</a>
+        <a href="#support">Support</a>
       </nav>
     </header>
 
     <main class="showcase-shell">
-      <section class="apps-showcase" id="apps" aria-labelledby="apps-title">
+      <section class="apps-showcase" id="apps" aria-labelledby="apps-title" tabindex="-1">
         <div class="apps-heading">
-          <h1 id="apps-title">Meet the apps</h1>
-          <p class="apps-count"><strong data-total-count>35</strong> apps and games<span class="release-snapshot">Updated December 11, 2026</span></p>
+          <div>
+            <h1 id="apps-title">Meet the apps</h1>
+            <p class="apps-count"><strong data-total-count>35</strong> apps and games <span class="release-snapshot">Updated December 13, 2026</span></p>
+          </div>
+          <div class="catalog-search" role="search" aria-label="App catalog" hidden>
+            <input type="search" id="app-search" aria-label="Search apps and games" aria-controls="app-grid" placeholder="Search apps and games" autocomplete="off" />
+          </div>
         </div>
+        <p class="search-status" id="search-status" role="status"></p>
         <div class="app-grid" id="app-grid"></div>
         <noscript><p class="noscript-note">Turn on JavaScript to view the app collection.</p></noscript>
       </section>
 
+      <section class="support-panel" id="support" aria-labelledby="support-title" tabindex="-1">
+        <img src="/assets/brand/italian-bros-support-transparent.png" alt="" width="900" height="681" loading="lazy" />
+        <div>
+          <h2 id="support-title">Need a hand?</h2>
+          <p>Questions, feedback, or help with one of our apps? You’ll reach the brothers who build them.</p>
+          <a href="mailto:italianbrosco@proton.me">Email us at italianbrosco@proton.me <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
     </main>
 
-    <dialog class="app-dialog" id="app-dialog" aria-labelledby="dialog-title">
+    <dialog class="app-dialog" id="app-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
       <button class="dialog-close" type="button" aria-label="Close app details">×</button>
       <img id="dialog-icon" alt="" width="384" height="384" />
       <p id="dialog-category"></p>
       <h2 id="dialog-title"></h2>
       <p id="dialog-description"></p>
       <div id="dialog-stores"></div>
+      <div class="app-info" id="dialog-info"></div>
       <button class="dialog-done" type="button">Done</button>
     </dialog>
 
-    <script src="/catalog.js?v=20261211.1"></script>
-    <script src="/app.js?v=20261207.3"></script>
+    <script src="/catalog.js?v=20261213.1"></script>
+    <script src="/app.js?v=20261213.1"></script>
   </body>
 </html>

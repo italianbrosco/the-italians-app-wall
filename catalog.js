@@ -36,6 +36,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/embrace-the-suck.webp",
     screenshot: "/assets/screenshots/embrace-the-suck.webp",
     screenshotAlt: "Embrace the Suck home screen showing today’s challenge, weekly challenge, progress, and upcoming workouts",
+    supportUrl: "/embrace-the-suck/support/",
+    privacyUrl: "/embrace-the-suck/privacy/",
     accent: "red"
   },
   {
@@ -46,8 +48,13 @@ window.APP_CATALOG = [
     icon: "/assets/icons/pt-airman.webp",
     screenshot: "/assets/screenshots/pt-airman-build8-readiness.webp",
     screenshotAlt: "PT Airman 1.1 readiness dashboard showing the profile selector, next-test scheduling, and score goals",
+    supportUrl: "/pt-airman/support/",
+    privacyUrl: "/pt-airman/privacy/",
     accent: "blue",
-    stores: { appStore: "https://apps.apple.com/us/app/pt-airman/id6804261545" }
+    stores: {
+      googlePlay: "https://play.google.com/store/apps/details?id=com.ptairman.mobile",
+      appStore: "https://apps.apple.com/us/app/pt-airman/id6804261545"
+    }
   },
   {
     id: "are-you-human",
@@ -57,6 +64,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/are-you-human.png",
     screenshot: "/assets/screenshots/are-you-human.png",
     screenshotAlt: "Are You Human home screen with a suspicious checkbox mascot and Prove It button",
+    supportUrl: "/are-you-human/support/",
+    privacyUrl: "/are-you-human/privacy/",
     accent: "lime"
   },
   {
@@ -67,6 +76,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/road-trip-arcade.webp",
     screenshot: "/assets/screenshots/road-trip-arcade.webp",
     screenshotAlt: "Road Trip Arcade pixel-art daytime highway home screen with five game choices",
+    supportUrl: "/road-trip-arcade/support/",
+    privacyUrl: "/road-trip-arcade/privacy/",
     accent: "arcade"
   },
   {
@@ -77,6 +88,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/marbles.webp",
     screenshot: "/assets/screenshots/marbles-build40-full-board.webp",
     screenshotAlt: "Marbles showing the entire wooden board, four player panels, turn indicator, dice controls, and chat",
+    supportUrl: "/marbles/support/",
+    privacyUrl: "/marbles/privacy/",
     accent: "amber",
     orientation: "landscape"
   },
@@ -100,6 +113,8 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/yawtzee-best-scorecard.webp",
     screenshotVersion: "20260922.2",
     screenshotAlt: "Yawtzee storefront screen showing the current Game Night scorecard home with resume and new scorecard actions",
+    supportUrl: "/clay-scorecard/support/",
+    privacyUrl: "/clay-scorecard/privacy/",
     accent: "clay"
   },
   {
@@ -145,6 +160,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/abc-smash.webp",
     screenshot: "/assets/screenshots/abc-smash.webp",
     screenshotAlt: "ABC Smash letter game with a colorful storybook bug in a leafy garden",
+    supportUrl: "/abc-smash/support/",
+    privacyUrl: "/abc-smash/privacy/",
     accent: "sky"
   },
   {
@@ -195,6 +212,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/blackwake-21.webp",
     screenshot: "/assets/screenshots/blackwake-21.jpg",
     screenshotAlt: "Blackwake 21 pixel-art pirate blackjack table with dealer, player cards, totals, and hit, stand, and double actions",
+    supportUrl: "/blackwake-21/support/",
+    privacyUrl: "/blackwake-21/privacy/",
     accent: "rose"
   },
   {
@@ -236,6 +255,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/dont-touch-red.png",
     screenshot: "/assets/screenshots/dont-touch-red-build24.webp",
     screenshotAlt: "Don’t Touch Red gameplay preview showing a white dot dodging a swarm of red hazards",
+    supportUrl: "/dont-touch-red/support/",
+    privacyUrl: "/dont-touch-red/privacy/",
     accent: "red"
   },
   {
@@ -247,6 +268,7 @@ window.APP_CATALOG = [
     screenshot: "/assets/screenshots/one-more.webp",
     screenshotVersion: "20260922.2",
     screenshotAlt: "One More storefront screen showing the current zero score, red plus-one button, save action, and bust chance",
+    privacyUrl: "/one-more/privacy/",
     accent: "red"
   },
   {
@@ -267,6 +289,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/tin-wings.webp",
     screenshot: "/assets/screenshots/tin-wings-store-gameplay.webp",
     screenshotAlt: "Tin Wings showing its landscape flight view over a clay-style airfield with the in-game controls",
+    supportUrl: "/tin-wings/support/",
+    privacyUrl: "/tin-wings/privacy/",
     accent: "steel",
     orientation: "landscape"
   },
@@ -278,6 +302,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/draw-your-defense.webp",
     screenshot: "/assets/screenshots/draw-your-defense-build4.webp",
     screenshotAlt: "Draw Your Defense showing Pip, a hand-drawn shield, and approaching enemies in an active wave",
+    supportUrl: "/draw-your-defense/support/",
+    privacyUrl: "/draw-your-defense/privacy/",
     accent: "blue"
   },
   {
@@ -288,6 +314,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/family-catechism.webp",
     screenshot: "/assets/screenshots/family-catechism-build14.webp",
     screenshotAlt: "Family Catechism welcome screen introducing daily lessons and family setup",
+    supportUrl: "/family-catechism/support/",
+    privacyUrl: "/family-catechism/privacy/",
     accent: "forest"
   },
   {
@@ -298,6 +326,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/coast-pt-crossed-anchors.webp",
     screenshot: "/assets/screenshots/coast-pt-build7.webp",
     screenshotAlt: "Coast PT readiness dashboard with Coast Guard fitness assessment tools",
+    privacyUrl: "/coast-pt/privacy/",
     accent: "blue"
   },
   {
@@ -308,6 +337,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/devil-pt.webp",
     screenshot: "/assets/screenshots/devil-pt-build9.webp",
     screenshotAlt: "Devil PT readiness dashboard with Marine Corps fitness assessment tools",
+    privacyUrl: "/devil-pt/privacy/",
     accent: "red"
   },
   {
@@ -318,6 +348,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/sailor-pt.webp",
     screenshot: "/assets/screenshots/sailor-pt-build8.webp",
     screenshotAlt: "Sailor PT readiness dashboard with Navy fitness assessment tools",
+    privacyUrl: "/sailor-pt/privacy/",
     accent: "steel"
   },
   {
@@ -349,6 +380,7 @@ window.APP_CATALOG = [
     icon: "/assets/icons/soldier-pt.webp",
     screenshot: "/assets/screenshots/soldier-pt.webp",
     screenshotAlt: "Soldier PT readiness dashboard with Army Fitness Test score and practice shortcuts",
+    privacyUrl: "/soldier-pt/privacy/",
     accent: "olive"
   },
   {
@@ -371,6 +403,8 @@ window.APP_CATALOG = [
     icon: "/assets/icons/ricochet.webp",
     screenshot: "/assets/screenshots/ricochet-current-campaign.webp",
     screenshotAlt: "Ricochet showing a room from the 100-room campaign, with targets and the shot guide",
+    supportUrl: "/ricochet/support/",
+    privacyUrl: "/ricochet/privacy/",
     accent: "lime"
   }
 ];

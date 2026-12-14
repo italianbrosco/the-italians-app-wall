@@ -86,7 +86,7 @@
           <img class="app-icon" src="${escapeHtml(app.icon)}" alt="" ${imageLoading} width="384" height="384" />
           <div class="app-copy">
             <span class="app-category">${escapeHtml(app.category)}</span>
-            <h3 id="title-${escapeHtml(app.id)}">${escapeHtml(app.name)}</h3>
+            <h2 id="title-${escapeHtml(app.id)}">${escapeHtml(app.name)}</h2>
             <p>${escapeHtml(app.cardDescription || app.description)}</p>
           </div>
         </div>
@@ -107,21 +107,41 @@
       </article>`;
   };
 
-  const supportMarkup = () => `
-    <article class="support-panel" aria-labelledby="support-title">
-      <img src="/assets/brand/italian-bros-support-transparent.png" alt="" width="900" height="681" loading="lazy" />
-      <div>
-        <h3 id="support-title">Need a hand?</h3>
-        <p>Questions, feedback, or help with one of our apps? You’ll reach the brothers who build them.</p>
-        <a href="mailto:italianbrosco@proton.me">Email us at italianbrosco@proton.me <span aria-hidden="true">→</span></a>
-      </div>
-    </article>`;
-
-  if (grid) grid.innerHTML = orderedCatalog.map(cardMarkup).join("") + supportMarkup();
+  if (grid) grid.innerHTML = orderedCatalog.map(cardMarkup).join("");
 
   document.querySelectorAll("[data-total-count]").forEach((node) => {
     node.textContent = String(catalog.length);
   });
+
+  const search = document.querySelector("#app-search");
+  const searchStatus = document.querySelector("#search-status");
+
+  if (search && searchStatus && grid && orderedCatalog.length) {
+    const cards = Array.from(grid.children);
+    const searchLabels = orderedCatalog.map((app) =>
+      `${app.name} ${app.category} ${app.description}`.toLowerCase()
+    );
+
+    const filterApps = () => {
+      const query = search.value.trim().toLowerCase();
+      const words = query.split(/\s+/);
+      let visibleCount = 0;
+      cards.forEach((card, index) => {
+        const matches = words.every((word) => searchLabels[index].includes(word));
+        card.hidden = !matches;
+        if (matches) visibleCount += 1;
+      });
+      searchStatus.textContent = "";
+      if (!query) return;
+      searchStatus.textContent = visibleCount
+        ? `${visibleCount} of ${catalog.length} apps and games`
+        : "No apps or games match your search.";
+    };
+
+    search.closest(".catalog-search").hidden = false;
+    search.addEventListener("input", filterApps);
+    filterApps();
+  }
 
   const dialog = document.querySelector("#app-dialog");
   const dialogIcon = document.querySelector("#dialog-icon");
@@ -129,6 +149,7 @@
   const dialogTitle = document.querySelector("#dialog-title");
   const dialogDescription = document.querySelector("#dialog-description");
   const dialogStores = document.querySelector("#dialog-stores");
+  const dialogInfo = document.querySelector("#dialog-info");
 
   const closeDialog = () => {
     if (dialog && dialog.open) dialog.close();
@@ -139,11 +160,11 @@
       const app = byId.get(button.dataset.appDetails);
       if (!app || !dialog) return;
       dialogIcon.src = app.icon;
-      dialogIcon.alt = `${app.name} app icon`;
       dialogCategory.textContent = app.category;
       dialogTitle.textContent = app.name;
       dialogDescription.textContent = app.description;
       dialogStores.innerHTML = storeMarkup(app);
+      dialogInfo.innerHTML = appInfoLinks(app);
       dialog.showModal();
     });
   });

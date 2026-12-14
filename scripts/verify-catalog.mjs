@@ -45,6 +45,14 @@ for (const entry of catalog) {
   files.add(entry.icon);
   files.add(entry.screenshotVersion ? `${entry.screenshot}?v=${entry.screenshotVersion}` : entry.screenshot);
 
+  for (const kind of ["support", "privacy"]) {
+    const url = entry[`${kind}Url`];
+    if (!url) continue;
+    assert.match(url, new RegExp(`^/[a-z0-9-]+/${kind}/$`), `${entry.id} needs a public ${kind} route`);
+    assert.ok(read(`${url.slice(1)}index.html`).length, `Missing ${kind} page for ${entry.id}`);
+    files.add(url);
+  }
+
   if (entry.stores) {
     assert.ok(Object.keys(entry.stores).length, `Empty store list for ${entry.id}`);
     for (const [store, url] of Object.entries(entry.stores)) {
@@ -65,7 +73,7 @@ assert.ok(ordered.slice(0, releaseCount).every((entry) => entry.stores), "Releas
 assert.ok(ordered.slice(releaseCount).every((entry) => !entry.stores), "Coming-soon apps must follow released apps");
 assert.doesNotMatch([index, app, read("catalog.js")].join("\n"), /testflight|closed test|apps\/testing/i);
 assert.match(app, /Google Play · Coming soon/);
-assert.match(app, /mailto:italianbrosco@proton\.me/);
+assert.match(index, /mailto:italianbrosco@proton\.me/);
 
 if (process.argv[2]) {
   const base = process.argv[2];
@@ -74,7 +82,7 @@ if (process.argv[2]) {
     await Promise.all(urls.slice(offset, offset + 8).map(async (url) => {
       const response = await fetch(new URL(url, base), { signal: AbortSignal.timeout(15000) });
       assert.ok(response.ok, `${url} returned HTTP ${response.status}`);
-      const filename = url === "/" ? "index.html" : url.slice(1).split("?")[0];
+      const filename = url.endsWith("/") ? `${url.slice(1)}index.html` : url.slice(1).split("?")[0];
       const body = Buffer.from(await response.arrayBuffer());
       assert.ok(body.equals(read(filename)), `The served ${url} differs from the verified catalog files`);
     }));
